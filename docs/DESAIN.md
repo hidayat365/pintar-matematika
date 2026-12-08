@@ -107,16 +107,25 @@ sumbernya tidak tersedia. Satu topik untuk setiap butir kisi-kisi, dikelompokkan
 
 | Kode | Bab | Topik | Isi soal |
 |---|---|---|---|
+| `ipas-barter-uang` | Bab 1 | Barter, Syarat & Fungsi Uang | sistem barter & kekurangannya, syarat benda jadi uang, fungsi uang, hitung pecahan rupiah |
+| `ipas-kebutuhan` | Bab 1 | Kebutuhan Primer, Sekunder & Tersier | penggolongan kebutuhan, kebutuhan vs keinginan, skala prioritas |
+| `ipas-jual-beli` | Bab 1 | Kegiatan & Tempat Jual Beli | unsur jual beli, pasar tradisional, pasar modern, koperasi, warung, toko daring |
+| `ipas-belanja-cerdas` | Bab 1 | Cara Cerdas Berbelanja | sikap belanja hemat & bijak, cek kedaluwarsa, hitung kembalian, menabung |
 | `ipas-peta` | Bab 2 | Mengenal Peta | pengertian peta, bagian-bagian peta (peta bergambar), simbol, warna, skala, mata angin, arah antarkota |
 | `ipas-jenis-peta` | Bab 2 | Jenis Peta | peta umum dan peta khusus, contoh-contohnya, bentang alam dan buatan |
 | `ipas-letak` | Bab 2 | Letak Astronomis dan Geografis | garis lintang dan bujur (gambar), letak Indonesia, bacaan batas wilayah daerah contoh |
 | `ipas-pemda` | Bab 2 | Pemerintahan Daerah | pemimpin tiap wilayah, urutan wilayah, DPRD dan perda, dinas, tugas daerah dan pusat |
+| `ipas-materi-wujud` | Bab 3 | Materi, Wujud & Sifat Benda | pengertian materi, massa & volume, penggolongan padat/cair/gas/energi, sifat tiap wujud |
+| `ipas-partikel` | Bab 3 | Sifat Partikel Zat | susunan, jarak, gaya tarik, dan gerak partikel (dilengkapi diagram partikel SVG) |
+| `ipas-perubahan-wujud` | Bab 3 | Perubahan Wujud Zat | mencair, membeku, menguap, mengembun, menyublim, mengkristal, serap/lepas kalor (diagram SVG) |
+| `ipas-hujan` | Bab 3 | Proses Terjadinya Hujan | siklus air: evaporasi, transpirasi, kondensasi, presipitasi, infiltrasi (diagram SVG) |
 | `ipas-gaya` | Bab 4 | Gaya dan Pengaruhnya | pengertian gaya, tarikan dan dorongan, pengaruh gaya pada bentuk dan gerak |
 | `ipas-macam-gaya` | Bab 4 | Macam-Macam Gaya | gaya otot, listrik, magnet, pegas, gravitasi, gesek; benda magnetis |
 | `ipas-manfaat-gaya` | Bab 4 | Manfaat Gaya | pemanfaatan gaya dalam kehidupan sehari-hari |
 | `ipas-gaya-gesek` | Bab 4 | Gaya Gesek dan Gerak Benda | permukaan kasar dan licin, gesek menguntungkan dan merugikan |
-| `ipas-bab-2`, `ipas-bab-4` | | Gabungan per bab | campuran subtopik bab itu |
-| `ipas-sumatif-2` | | Latihan Sumatif 2 | campuran seluruh kisi-kisi |
+| `ipas-bab-1` .. `ipas-bab-4` | | Gabungan per bab | campuran subtopik bab itu |
+| `ipas-sumatif-2` | | Latihan Sumatif 2 | campuran Bab 2 dan Bab 4 |
+| `ipas-semua` | | Campuran Semua Bab | campuran seluruh Bab 1–4 |
 
 Sebagian soal bergambar (SVG buatan server): peta berlabel dengan tanda tanya pada bagian yang
 ditanyakan, mata angin, letak dua kota, kisi garis lintang dan bujur, dan simbol peta. Daerah pada

@@ -18,9 +18,11 @@ Repositori ini berisi dua program belajar matematika:
   (Unit 1–7 semester 1, Unit 8–12 semester 2), ditambah Semester 1 Review, Semester 2 Review, dan
   paket Latihan Tes Sumatif 3 sesuai kisi-kisi sekolah (soal berbahasa Inggris, pembahasan
   berbahasa Indonesia)
-- IPAS kelas 4 — sesuai kisi-kisi Sumatif 2: Bab 2 (peta, jenis peta, letak astronomis dan geografis,
-  pemerintahan daerah) dan Bab 4 (gaya, macam-macam gaya, manfaat gaya, gaya gesek), ditambah gabungan per bab
-  dan Latihan Sumatif 2
+- IPAS kelas 4 — mencakup Bab 1 (barter, syarat & fungsi uang, kebutuhan primer/sekunder/tersier, jual beli,
+  cara cerdas berbelanja), Bab 2 (peta, jenis peta, letak astronomis & geografis, pemerintahan daerah),
+  Bab 3 (materi & wujud zat, sifat partikel, perubahan wujud zat, proses terjadinya hujan), dan Bab 4
+  (gaya, macam-macam gaya, manfaat gaya, gaya gesek), ditambah gabungan per bab, Latihan Sumatif 2, dan
+  Campuran Semua Bab
 - Bahasa Sunda kelas 1 — mengikuti buku Dinas Pendidikan Provinsi Jawa Barat *Pamekar Diajar Basa
   Sunda*: satu topik per pangajaran (1–4 semester 1, 5–8 semester 2), ditambah gabungan tiap semester
 - Nilai langsung dihitung, lengkap dengan pembahasan tiap soal
