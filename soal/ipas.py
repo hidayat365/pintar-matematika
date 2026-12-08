@@ -1,8 +1,12 @@
 """Pembangkit soal IPAS SD kelas 4.
 
-Materi mengikuti kisi-kisi Sumatif 2 IPAS kelas 4 dari sekolah:
+Materi mengikuti buku dan kisi-kisi IPAS kelas 4 SD:
+- Bab 1 "Nilai Uang dan Bijak Mengelola Keuangan": sistem barter, syarat dan fungsi uang,
+  kebutuhan primer/sekunder/tersier, jual beli dan tempatnya, cara cerdas berbelanja.
 - Bab 2 "Letak Wilayah pada Peta dan Pemerintahan Daerah": mengenal peta, jenis peta,
   letak astronomis dan geografis, pemerintahan daerah.
+- Bab 3 "Wujud Zat dan Proses Perubahannya": materi/zat, wujud dan sifat benda,
+  sifat partikel zat, perubahan wujud zat, proses terjadinya hujan.
 - Bab 4 "Gaya di Sekitar Kita": gaya dan pengaruhnya, macam-macam gaya, manfaat gaya,
   pengaruh gaya gesek terhadap gerak benda.
 
@@ -24,11 +28,21 @@ from .umum import (
     teks_svg,
 )
 
+B1 = "Bab 1 · Nilai Uang dan Bijak Mengelola Keuangan"
 B2 = "Bab 2 · Letak Wilayah pada Peta dan Pemerintahan Daerah"
+B3 = "Bab 3 · Wujud Zat dan Proses Perubahannya"
 B4 = "Bab 4 · Gaya di Sekitar Kita"
 GAB = "Gabungan"
 
 TOPIK = [
+    {"kode": "ipas-barter-uang", "nama": "Barter, Syarat & Fungsi Uang", "ikon": "🪙", "kelompok": B1,
+     "ket": "Sistem barter dan kekurangannya, syarat serta fungsi uang"},
+    {"kode": "ipas-kebutuhan", "nama": "Kebutuhan Primer, Sekunder & Tersier", "ikon": "🛍️", "kelompok": B1,
+     "ket": "Jenis kebutuhan, perbedaan kebutuhan vs keinginan, skala prioritas"},
+    {"kode": "ipas-jual-beli", "nama": "Kegiatan & Tempat Jual Beli", "ikon": "🏪", "kelompok": B1,
+     "ket": "Hal-hal dalam jual beli, pasar tradisional, modern, koperasi, daring"},
+    {"kode": "ipas-belanja-cerdas", "nama": "Cara Cerdas Berbelanja", "ikon": "💡", "kelompok": B1,
+     "ket": "Belanja hemat dan bijak, mengecek barang, serta menabung"},
     {"kode": "ipas-peta", "nama": "Mengenal Peta", "ikon": "🗺️", "kelompok": B2,
      "ket": "Pengertian peta, bagian-bagian peta, simbol, skala, mata angin"},
     {"kode": "ipas-jenis-peta", "nama": "Jenis Peta", "ikon": "📍", "kelompok": B2,
@@ -37,6 +51,14 @@ TOPIK = [
      "ket": "Garis lintang dan bujur, batas-batas wilayah"},
     {"kode": "ipas-pemda", "nama": "Pemerintahan Daerah", "ikon": "🏛️", "kelompok": B2,
      "ket": "Struktur, pemimpin, dan tugas pemerintah daerah"},
+    {"kode": "ipas-materi-wujud", "nama": "Materi, Wujud & Sifat Benda", "ikon": "🧊", "kelompok": B3,
+     "ket": "Pengertian materi, benda padat, cair, gas, dan sifat-sifatnya"},
+    {"kode": "ipas-partikel", "nama": "Sifat Partikel Zat", "ikon": "⚛️", "kelompok": B3,
+     "ket": "Susunan, jarak, gaya tarik, dan gerak partikel padat, cair, gas"},
+    {"kode": "ipas-perubahan-wujud", "nama": "Perubahan Wujud Zat", "ikon": "🔥", "kelompok": B3,
+     "ket": "Mencair, membeku, menguap, mengembun, menyublim, mengkristal"},
+    {"kode": "ipas-hujan", "nama": "Proses Terjadinya Hujan", "ikon": "🌧️", "kelompok": B3,
+     "ket": "Siklus air: evaporasi, transpirasi, kondensasi, presipitasi, infiltrasi"},
     {"kode": "ipas-gaya", "nama": "Gaya dan Pengaruhnya", "ikon": "👐", "kelompok": B4,
      "ket": "Pengertian gaya, pengaruh gaya pada bentuk dan gerak benda"},
     {"kode": "ipas-macam-gaya", "nama": "Macam-Macam Gaya", "ikon": "🧲", "kelompok": B4,
@@ -45,12 +67,18 @@ TOPIK = [
      "ket": "Pemanfaatan gaya dalam kehidupan sehari-hari"},
     {"kode": "ipas-gaya-gesek", "nama": "Gaya Gesek dan Gerak Benda", "ikon": "🛞", "kelompok": B4,
      "ket": "Permukaan kasar dan licin, gaya gesek yang menguntungkan dan merugikan"},
+    {"kode": "ipas-bab-1", "nama": "Gabungan Bab 1", "ikon": "🪙", "kelompok": GAB,
+     "ket": "Nilai uang, kebutuhan, jual beli, dan cara cerdas berbelanja"},
     {"kode": "ipas-bab-2", "nama": "Gabungan Bab 2", "ikon": "🗺️", "kelompok": GAB,
      "ket": "Peta, letak wilayah, dan pemerintahan daerah"},
+    {"kode": "ipas-bab-3", "nama": "Gabungan Bab 3", "ikon": "🧊", "kelompok": GAB,
+     "ket": "Materi, wujud zat, partikel, perubahan wujud, dan hujan"},
     {"kode": "ipas-bab-4", "nama": "Gabungan Bab 4", "ikon": "⚙️", "kelompok": GAB,
      "ket": "Semua materi gaya"},
     {"kode": "ipas-sumatif-2", "nama": "Latihan Sumatif 2", "ikon": "📝", "kelompok": GAB,
      "ket": "Sesuai kisi-kisi: Bab 2 dan Bab 4"},
+    {"kode": "ipas-semua", "nama": "Campuran Semua Bab", "ikon": "🌈", "kelompok": GAB,
+     "ket": "Gabungan Bab 1, Bab 2, Bab 3, dan Bab 4"},
 ]
 
 
@@ -87,6 +115,525 @@ def _tanda(cx, cy):
     """Lingkaran merah bertanda tanya untuk menunjuk bagian gambar."""
     return (f'<circle cx="{cx}" cy="{cy}" r="7" fill="#d6394a" stroke="none"/>'
             + _teks(cx, cy + 3.2, "?", 9, warna="#ffffff"))
+
+
+# ============================================= Bab 1 · barter, syarat & fungsi uang
+
+FUNGSI_UANG = {
+    "alat tukar": "mempermudah pertukaran barang dan jasa tanpa harus mencari kecocokan barang seperti barter",
+    "satuan hitung": "menentukan dan membandingkan nilai atau harga berbagai barang dan jasa",
+    "alat pembayaran": "membayar berbagai transaksi seperti pajak, tagihan listrik, atau ongkos angkutan",
+    "alat penyimpan kekayaan": "menyimpan sebagian penghasilan atau uang saku dalam bentuk tabungan untuk masa depan",
+    "alat pemindah kekayaan": "memindahkan harta dari satu tempat ke tempat lain dengan menjual aset lalu membelinya di tempat baru",
+    "standar pembayaran utang": "menentukan besarnya cicilan atau pelunasan utang di masa yang akan datang",
+}
+
+
+def p_fungsi_uang(r):
+    nama = r.choice(list(FUNGSI_UANG))
+    if r.random() < 0.5:
+        return teks_pilihan(
+            r, f"Fungsi uang untuk {FUNGSI_UANG[nama]} disebut fungsi uang sebagai …", nama,
+            r.sample([n for n in FUNGSI_UANG if n != nama], 3),
+            f"Sebagai {nama}, uang berperan untuk {FUNGSI_UANG[nama]}.")
+    return teks_pilihan(
+        r, f"Maksud dari fungsi uang sebagai {nama} adalah …", FUNGSI_UANG[nama],
+        r.sample([d for n, d in FUNGSI_UANG.items() if n != nama], 3),
+        f"Fungsi uang sebagai {nama} adalah {FUNGSI_UANG[nama]}.")
+
+
+_SYARAT_UANG = [
+    "diterima dan diakui secara umum oleh masyarakat",
+    "tahan lama dan tidak mudah rusak",
+    "mudah dibawa ke mana-mana",
+    "mudah dibagi menjadi pecahan kecil tanpa mengurangi nilainya",
+    "nilainya stabil dan tidak mudah berubah drastis",
+    "tidak mudah dipalsukan",
+    "memiliki kualitas yang seragam dan jelas",
+]
+_BUKAN_SYARAT_UANG = [
+    "ukurannya sangat besar dan berat",
+    "mudah membusuk atau cepat rusak",
+    "hanya diakui oleh satu orang saja",
+    "sangat mudah ditiru atau dipalsukan",
+    "nilainya berubah-ubah setiap menit",
+    "tidak dapat dipecah menjadi nilai yang lebih kecil",
+]
+
+
+def p_syarat_uang(r):
+    if r.random() < 0.5:
+        benar = r.choice(_SYARAT_UANG)
+        soal = teks_pilihan(
+            r, "Berikut ini yang merupakan syarat sebuah benda dapat dijadikan uang atau alat tukar adalah …",
+            benar, r.sample(_BUKAN_SYARAT_UANG, 3),
+            f"Benda yang dijadikan uang harus memenuhi syarat, salah satunya {benar}.")
+        return _k(soal, "syarat-uang", True, benar)
+    benar = r.choice(_BUKAN_SYARAT_UANG)
+    soal = teks_pilihan(
+        r, "Berikut ini yang BUKAN syarat sebuah benda dapat dijadikan uang atau alat tukar adalah …",
+        benar, r.sample(_SYARAT_UANG, 3),
+        f"Uang tidak boleh memiliki sifat {benar} karena menyulitkan transaksi.")
+    return _k(soal, "syarat-uang", False, benar)
+
+
+def p_hitung_uang(r):
+    if r.random() < 0.55:
+        p1, p2 = r.choice([(5000, 1000), (10000, 2000), (10000, 5000), (20000, 5000), (2000, 500)])
+        n1, n2 = r.randint(1, 4), r.randint(1, 5)
+        jenis2 = "keping" if p2 <= 1000 else "lembar"
+        total = n1 * p1 + n2 * p2
+        return angka(
+            r, f"Di dompet terdapat {n1} lembar uang Rp{fmt(p1)} dan {n2} {jenis2} uang Rp{fmt(p2)}. "
+               f"Jumlah nilai uang seluruhnya adalah …",
+            total, f"({n1} × Rp{fmt(p1)}) + ({n2} × Rp{fmt(p2)}) = Rp{fmt(n1 * p1)} + Rp{fmt(n2 * p2)} = Rp{fmt(total)}.",
+            salah=[total + p2, total - p2, total + p1, n1 * p2 + n2 * p1], awalan="Rp", langkah=[500, 1000, 2000, 5000])
+    besar, kecil = r.choice([(10000, 2000), (10000, 5000), (20000, 5000), (20000, 2000),
+                             (50000, 5000), (50000, 10000), (100000, 20000), (100000, 10000)])
+    banyak = besar // kecil
+    return angka(
+        r, f"Satu lembar uang Rp{fmt(besar)} jika ditukar dengan pecahan Rp{fmt(kecil)} akan mendapat …",
+        banyak, f"Rp{fmt(besar)} : Rp{fmt(kecil)} = {banyak} lembar.",
+        salah=[banyak + 1, banyak + 2, banyak * 2, max(1, banyak - 1)], satuan=" lembar", langkah=[1, 2, 5])
+
+
+_BARTER_UANG = [
+    ("Kegiatan tukar-menukar barang secara langsung tanpa menggunakan uang disebut …", "barter",
+     ["jual beli", "menabung", "kredit"],
+     "Barter adalah cara transaksi sebelum ada uang dengan menukar barang dengan barang."),
+    ("Salah satu kekurangan utama sistem barter adalah …",
+     "sulit menemukan orang yang sama-sama membutuhkan barang yang ditukar",
+     ["transaksi berjalan sangat cepat", "nilai barang selalu sama persis", "tidak memerlukan barang apa pun"],
+     "Barter menuntut kesesuaian kebutuhan ganda (kedua pihak harus sama-sama membutuhkan barang lawan)."),
+    ("Mengapa menukar seekor sapi dengan sekantong beras sulit dilakukan dalam sistem barter?",
+     "karena sulit menentukan nilai tukar yang sebanding dan hewan tidak bisa dipecah",
+     ["karena beras lebih berat daripada sapi", "karena sapi tidak dibutuhkan manusia", "karena beras selalu gratis"],
+     "Pada barter, barang bernilai besar sulit dipecah menjadi nilai yang lebih kecil."),
+    ("Kekurangan barter ketika menukar hasil panen seperti buah atau sayuran adalah barang tersebut …",
+     "mudah membusuk dan tidak tahan disimpan lama",
+     ["tahan hingga ratusan tahun", "mudah dimasukkan ke saku", "nilainya selalu naik setiap jam"],
+     "Barang pangan mudah rusak sehingga tidak cocok disimpan lama sebagai alat tukar."),
+    ("Kekurangan barter dalam hal membawa barang untuk ditukar adalah …",
+     "barang berukuran besar dan berat sulit dibawa ke tempat jauh",
+     ["barang terlalu ringan sehingga hilang", "semua barang berbentuk kertas tipis", "barang selalu berpindah sendiri"],
+     "Membawa barang seperti hasil panen atau ternak jauh lebih merepotkan daripada membawa uang."),
+    ("Syarat uang yang berarti uang harus dapat dipakai semua orang di berbagai tempat disebut …",
+     "diterima secara umum", ["mudah pecah", "mudah terbakar", "sulit dihitung"],
+     "Uang harus diterima secara umum (acceptability) agar sah digunakan siapa saja."),
+    ("Uang kertas dan uang logam dirancang berukuran kecil dan ringan agar memenuhi syarat …",
+     "mudah dibawa ke mana-mana", ["sulit disimpan", "cepat rusak", "hanya dipakai di rumah"],
+     "Syarat mudah dibawa (portability) memudahkan orang bertransaksi di mana saja."),
+    ("Uang rupiah memiliki pecahan Rp1.000, Rp2.000, Rp5.000, hingga Rp100.000 agar memenuhi syarat …",
+     "mudah dibagi menjadi satuan kecil tanpa mengurangi nilai",
+     ["sulit dihitung", "cepat berubah warna", "tidak bisa ditukar"],
+     "Beragam pecahan memudahkan pembayaran sesuai harga barang (divisibility)."),
+    ("Benang pengaman dan tanda air pada uang kertas rupiah dibuat agar memenuhi syarat …",
+     "tidak mudah dipalsukan", ["mudah robek", "berat saat dibawa", "hanya bisa dipakai sekali"],
+     "Ciri keaslian uang melindungi masyarakat dari peredaran uang palsu."),
+    ("Dua fungsi asli (utama) uang adalah sebagai alat tukar dan …", "satuan hitung",
+     ["hiasan dinding", "mainan anak", "bahan bakar"],
+     "Fungsi asli uang ada dua: alat tukar dan satuan hitung (pengukur nilai barang)."),
+    ("Budi membandingkan harga buku tulis Rp5.000 dan pensil Rp2.000. Uang berfungsi sebagai …",
+     "satuan hitung", ["alat pemindah kekayaan", "standar utang", "barang barter"],
+     "Menentukan dan membandingkan harga barang menunjukkan fungsi uang sebagai satuan hitung."),
+    ("Siti menyisihkan uang jajan di celengan untuk membeli tas baru tahun depan. Uang berfungsi sebagai …",
+     "alat penyimpan kekayaan", ["alat tukar barter", "alat pengukur panjang", "hiasan"],
+     "Menabung uang untuk kebutuhan masa depan adalah fungsi uang sebagai penyimpan kekayaan."),
+    ("Ayah membayar tagihan listrik bulanan menggunakan uang. Dalam hal ini uang berfungsi sebagai …",
+     "alat pembayaran", ["barang barter", "alat pengukur berat", "alat permainan"],
+     "Membayar tagihan, pajak, atau ongkos adalah fungsi turunan uang sebagai alat pembayaran."),
+    ("Uang kertas dan uang logam yang biasa kita gunakan sehari-hari disebut uang …", "kartal",
+     ["giral", "barter", "barang"],
+     "Uang kartal terdiri atas uang kertas dan uang logam yang sah dipakai sehari-hari."),
+    ("Alat pembayaran non-tunai seperti cek, giro, dan saldo rekening bank disebut uang …", "giral",
+     ["kartal", "logam", "kuno"],
+     "Uang giral adalah alat pembayaran berupa simpanan di bank atau surat berharga seperti cek."),
+    ("Lembaga di Indonesia yang berwenang mencetak dan mengedarkan uang rupiah adalah …", "Bank Indonesia",
+     ["Koperasi Sekolah", "Kantor Pos", "Dinas Pariwisata"],
+     "Bank Indonesia (BI) adalah bank sentral yang menerbitkan dan mengedarkan rupiah."),
+    ("Mata uang resmi Negara Kesatuan Republik Indonesia adalah …", "Rupiah",
+     ["Ringgit", "Dolar", "Baht"],
+     "Rupiah (Rp) adalah mata uang sah di Indonesia."),
+    ("Nilai yang tertulis pada permukaan uang, misalnya Rp10.000, disebut nilai …", "nominal",
+     ["intrinsik", "barter", "tukar bahan"],
+     "Nilai nominal adalah angka yang tertera pada uang, sedangkan nilai intrinsik adalah nilai bahan pembuatnya."),
+]
+
+
+# =================================== Bab 1 · kebutuhan primer, sekunder & tersier
+
+KEBUTUHAN = {
+    "primer": [
+        "makanan bergizi sehari-hari", "air minum bersih", "pakaian untuk melindungi tubuh",
+        "rumah atau tempat tinggal", "obat saat sedang sakit", "beras dan lauk pauk",
+        "seragam sekolah", "pendidikan dasar", "istirahat dan tidur yang cukup", "air bersih untuk mandi",
+    ],
+    "sekunder": [
+        "sepeda untuk berangkat ke sekolah", "televisi di ruang keluarga", "lemari es (kulkas)",
+        "kipas angin di kamar", "meja dan kursi belajar", "komputer atau laptop belajar",
+        "jam tangan biasa", "sepatu olahraga", "rak buku di rumah", "tas ransel tambahan",
+    ],
+    "tersier": [
+        "mobil sport mewah", "perhiasan berlian mahal", "liburan ke luar negeri dengan kelas mewah",
+        "jam tangan emas bertatahkan permata", "kapal pesiar pribadi", "tas bermerek sangat mahal",
+        "rumah vila mewah untuk liburan", "koleksi barang antik berharga ratusan juta",
+        "pesawat pribadi", "ponsel edisi mewah berlapis emas",
+    ],
+}
+
+p_pilih_kebutuhan = _pilih_satu(
+    KEBUTUHAN, "Berikut ini yang merupakan contoh kebutuhan {nama} adalah …",
+    lambda nama, benar: f'"{benar.capitalize()}" termasuk kebutuhan {nama}.')
+
+
+def p_prioritas(r):
+    benar = r.choice(KEBUTUHAN["primer"])
+    lain = KEBUTUHAN["sekunder"] + KEBUTUHAN["tersier"]
+    soal = teks_pilihan(
+        r, "Jika uang yang dimiliki terbatas, manakah yang sebaiknya didahulukan dalam skala prioritas?",
+        benar, r.sample(lain, 3),
+        f'"{benar.capitalize()}" termasuk kebutuhan primer (pokok) sehingga harus didahulukan.')
+    return _k(soal, "prioritas", benar)
+
+
+BUTUH_INGIN = {
+    "kebutuhan": [
+        "membeli buku tulis saat buku sekolah sudah habis",
+        "membeli obat ketika sedang demam",
+        "membeli makan siang saat lapar",
+        "membeli sepatu sekolah karena sepatu lama sudah rusak",
+        "membeli seragam sekolah yang sesuai aturan",
+        "membeli pensil dan penghapus untuk ulangan",
+        "membayar air bersih di rumah",
+        "membeli jaket hangat saat musim hujan",
+    ],
+    "keinginan": [
+        "membeli mainan baru padahal di rumah sudah punya banyak",
+        "membeli tas bergambar tokoh favorit padahal tas lama masih bagus",
+        "membeli minuman kekinian mahal setiap hari",
+        "membeli sepatu edisi terbatas hanya untuk pamer",
+        "membeli jam tangan baru karena melihat iklan di televisi",
+        "membeli boneka mahal yang jarang dimainkan",
+        "mengganti kotak pensil setiap minggu padahal masih utuh",
+        "membeli stiker mahal dengan menghabiskan seluruh uang jajan",
+    ],
+}
+
+p_butuh_ingin = _pilih_satu(
+    BUTUH_INGIN, "Berikut ini yang merupakan contoh {nama} adalah …",
+    lambda nama, benar: f'"{benar.capitalize()}" termasuk {nama}.')
+
+
+_KEBUTUHAN = [
+    ("Kebutuhan pokok yang harus dipenuhi agar manusia dapat bertahan hidup disebut kebutuhan …", "primer",
+     ["sekunder", "tersier", "mewah"],
+     "Kebutuhan primer adalah kebutuhan paling mendasar, seperti pangan, sandang, dan papan."),
+    ("Tiga kebutuhan primer (pokok) utama manusia adalah …", "pangan, sandang, dan papan",
+     ["mobil, perhiasan, dan vila", "televisi, sepeda, dan radio", "mainan, stiker, dan komik"],
+     "Pangan (makanan), sandang (pakaian), dan papan (tempat tinggal) adalah tiga kebutuhan pokok."),
+    ("Istilah 'sandang' dalam kebutuhan primer berarti …", "pakaian", ["makanan", "rumah", "kendaraan"],
+     "Pangan = makanan, sandang = pakaian, papan = tempat tinggal."),
+    ("Istilah 'papan' dalam kebutuhan primer berarti …", "tempat tinggal atau rumah",
+     ["makanan bergizi", "pakaian sehari-hari", "peralatan sekolah"],
+     "Papan adalah tempat tinggal untuk berlindung dari panas dan hujan."),
+    ("Istilah 'pangan' dalam kebutuhan primer berarti …", "makanan dan minuman",
+     ["pakaian", "tempat tinggal", "perabotan rumah"],
+     "Pangan adalah makanan dan minuman yang dibutuhkan tubuh setiap hari."),
+    ("Kebutuhan tambahan yang dipenuhi setelah kebutuhan primer terpenuhi disebut kebutuhan …", "sekunder",
+     ["primer", "tersier", "darurat"],
+     "Kebutuhan sekunder melengkapi kenyamanan hidup setelah kebutuhan pokok terpenuhi."),
+    ("Kebutuhan akan barang mewah yang biasanya dipenuhi setelah primer dan sekunder terpenuhi disebut kebutuhan …",
+     "tersier", ["primer", "sekunder", "pokok"],
+     "Kebutuhan tersier adalah kebutuhan barang mewah untuk kesenangan atau prestise."),
+    ("Daftar urutan kebutuhan dari yang paling penting hingga yang bisa ditunda disebut …", "skala prioritas",
+     ["daftar barter", "nota belanja", "fungsi uang"],
+     "Skala prioritas membantu kita mendahulukan kebutuhan yang paling penting dan mendesak."),
+    ("Perbedaan utama antara kebutuhan dan keinginan adalah …",
+     "kebutuhan harus dipenuhi agar hidup terjaga, sedangkan keinginan boleh ditunda",
+     ["keinginan lebih penting daripada kebutuhan", "kebutuhan hanya berupa mainan", "keinginan wajib dibeli setiap hari"],
+     "Jika kebutuhan tidak dipenuhi hidup terganggu, sedangkan keinginan tidak berdampak besar bila ditunda."),
+    ("Seorang siswa kehabisan buku tulis untuk belajar, tetapi ia juga melihat mainan baru di toko. "
+     "Menurut skala prioritas, yang sebaiknya dibeli lebih dulu adalah …",
+     "buku tulis karena merupakan kebutuhan belajar",
+     ["mainan baru agar tidak bosan", "keduanya dengan berutang", "stiker hiasan dulu"],
+     "Kebutuhan belajar lebih penting dan mendesak daripada keinginan membeli mainan."),
+    ("Kebutuhan yang harus segera dipenuhi saat itu juga, misalnya obat bagi orang sakit, disebut kebutuhan …",
+     "sekarang (mendesak)", ["masa depan", "tersier", "mewah"],
+     "Kebutuhan sekarang tidak bisa ditunda karena berdampak langsung pada keselamatan atau kesehatan."),
+    ("Menabung untuk biaya masuk SMP beberapa tahun lagi termasuk kebutuhan …", "masa depan",
+     ["tersier", "sekarang", "keinginan sesaat"],
+     "Kebutuhan masa depan disiapkan sejak dini, misalnya lewat tabungan pendidikan."),
+    ("Olahraga, makanan bergizi, dan istirahat termasuk kebutuhan …", "jasmani",
+     ["rohani", "tersier", "mewah"],
+     "Kebutuhan jasmani berkaitan langsung dengan kesehatan dan pertumbuhan fisik tubuh."),
+    ("Beribadah, membaca buku yang bermanfaat, dan kasih sayang keluarga termasuk kebutuhan …", "rohani",
+     ["jasmani", "tersier", "papan"],
+     "Kebutuhan rohani memenuhi ketenangan jiwa, akal, dan perasaan."),
+    ("Jalan raya, jembatan, dan taman umum merupakan contoh kebutuhan …", "kelompok (bersama)",
+     ["individu saja", "tersier", "pribadi"],
+     "Kebutuhan kelompok dimanfaatkan bersama-sama oleh masyarakat luas."),
+    ("Dampak jika seseorang selalu mendahulukan keinginan daripada kebutuhan adalah …",
+     "uang cepat habis dan kebutuhan pokok bisa tidak terpenuhi",
+     ["tabungan menjadi sangat banyak", "semua kebutuhan pokok otomatis terpenuhi", "harga barang menjadi gratis"],
+     "Mendahulukan keinginan membuat pengeluaran boros sehingga kebutuhan penting terabaikan."),
+]
+
+
+# ============================================ Bab 1 · kegiatan & tempat jual beli
+
+UNSUR_JB = {
+    "penjual": "pihak yang menawarkan dan menyerahkan barang atau jasa kepada pembeli",
+    "pembeli": "pihak yang membutuhkan barang atau jasa dan membayar sesuai harga yang disepakati",
+    "barang atau jasa": "objek yang diperjualbelikan untuk memenuhi kebutuhan pembeli",
+    "uang": "alat pembayaran yang sah untuk menyelesaikan transaksi jual beli",
+    "kesepakatan harga": "persetujuan bersama antara penjual dan pembeli mengenai harga barang",
+}
+
+
+def p_unsur_jb(r):
+    nama = r.choice(list(UNSUR_JB))
+    if r.random() < 0.5:
+        return teks_pilihan(
+            r, f"Dalam kegiatan jual beli, {UNSUR_JB[nama]} disebut …", nama,
+            r.sample([n for n in UNSUR_JB if n != nama], 3),
+            f"{nama.capitalize()} adalah {UNSUR_JB[nama]}.")
+    return teks_pilihan(
+        r, f"Peran {nama} dalam kegiatan jual beli adalah …", UNSUR_JB[nama],
+        r.sample([d for n, d in UNSUR_JB.items() if n != nama], 3),
+        f"{nama.capitalize()} berperan sebagai {UNSUR_JB[nama]}.")
+
+
+TEMPAT_JB = {
+    "pasar tradisional": [
+        "pembeli dan penjual dapat melakukan tawar-menawar harga secara langsung",
+        "pedagang menjual sayur, buah, ikan, dan bumbu dapur di kios atau los sederhana",
+        "harga barang tidak selalu terpasang label tetap sehingga bisa ditawar",
+        "ramai pada pagi hari dengan banyak pedagang hasil bumi lokal",
+    ],
+    "pasar modern (supermarket)": [
+        "pembeli mengambil sendiri barang di rak lalu membayar di kasir dengan harga pas",
+        "setiap barang ditempeli label harga dan barcode yang tidak bisa ditawar",
+        "ruangan ber-AC, bersih, tertata rapi, dan menggunakan keranjang atau troli",
+        "pembayaran di kasir dapat menggunakan uang tunai, kartu, atau QRIS",
+    ],
+    "koperasi sekolah": [
+        "menyediakan buku tulis, pensil, dan seragam di lingkungan sekolah untuk siswa",
+        "dikelola bersama oleh warga sekolah dengan harga terjangkau bagi murid",
+        "melatih siswa belajar berwirausaha dan berkoperasi di sekolah",
+        "keuntungannya dimanfaatkan kembali untuk kepentingan anggota sekolah",
+    ],
+    "toko daring (online)": [
+        "pembeli memesan barang melalui aplikasi atau situs web di ponsel lalu dikirim kurir",
+        "penjual dan pembeli bertransaksi tanpa harus bertemu secara langsung",
+        "pembeli memilih barang dari foto, ulasan, dan deskripsi di internet",
+        "barang yang dibeli dikirimkan ke alamat rumah menggunakan jasa ekspedisi",
+    ],
+    "warung kelontong": [
+        "toko kecil di dekat rumah yang menjual kebutuhan harian seperti beras, sabun, dan telur",
+        "mudah dijangkau tetangga sekitar ketika membutuhkan bahan dapur mendadak",
+        "dikelola oleh pemilik rumah di lingkungan pemukiman warga",
+        "menjual kebutuhan pokok dalam jumlah eceran dekat tempat tinggal",
+    ],
+}
+
+p_tempat_jb = _golongkan(
+    TEMPAT_JB, 'Ciri "{contoh}" terdapat pada tempat jual beli berupa …',
+    lambda nama, contoh: f"Ciri tersebut khas pada {nama}.")
+
+p_ciri_tempat = _pilih_satu(
+    TEMPAT_JB, "Berikut ini yang merupakan ciri kegiatan jual beli di {nama} adalah …",
+    lambda nama, benar: f'"{benar.capitalize()}" adalah ciri {nama}.')
+
+
+_JUAL_BELI = [
+    ("Kegiatan menukar barang atau jasa dengan uang antara penjual dan pembeli disebut …", "jual beli",
+     ["barter", "gotong royong", "reboisasi"],
+     "Jual beli adalah transaksi pertukaran barang/jasa dengan uang yang disepakati bersama."),
+    ("Kegiatan mengajukan penawaran harga yang lebih rendah kepada penjual sebelum sepakat disebut …",
+     "tawar-menawar", ["menabung", "distribusi", "produksi"],
+     "Tawar-menawar biasa terjadi di pasar tradisional hingga tercapai harga sepakat."),
+    ("Tempat jual beli yang paling sering dijumpai kegiatan tawar-menawar adalah …", "pasar tradisional",
+     ["minimarket", "supermarket", "mal"],
+     "Di pasar tradisional harga belum dipatok tetap sehingga pembeli bisa menawar."),
+    ("Perbedaan utama antara pasar tradisional dan pasar modern adalah …",
+     "di pasar tradisional bisa tawar-menawar, sedangkan di pasar modern harga sudah pas",
+     ["pasar tradisional tidak memakai uang", "pasar modern hanya menjual sayur", "pasar tradisional hanya buka di internet"],
+     "Pasar modern menggunakan sistem harga pas dan swalayan, sedangkan pasar tradisional ada tawar-menawar."),
+    ("Sistem berbelanja di mana pembeli mengambil sendiri barang dari rak lalu membayar di kasir disebut …",
+     "swalayan", ["barter", "lelang", "kredit"],
+     "Swalayan artinya melayani diri sendiri, ciri khas supermarket dan minimarket."),
+    ("Bukti tertulis rincian barang yang dibeli beserta total harganya disebut …", "struk atau nota belanja",
+     ["peta lokasi", "kartu pelajar", "buku gambar"],
+     "Struk atau nota berguna untuk mengecek kecocokan harga dan bukti pembelian."),
+    ("Kegiatan menghasilkan barang atau jasa disebut …", "produksi", ["distribusi", "konsumsi", "transaksi"],
+     "Produksi adalah kegiatan membuat atau menghasilkan barang/jasa; pelakunya disebut produsen."),
+    ("Orang atau pihak yang menghasilkan barang, misalnya petani padi atau perajin batik, disebut …", "produsen",
+     ["konsumen", "distributor", "kurir"],
+     "Produsen adalah pihak yang melakukan kegiatan produksi."),
+    ("Kegiatan menyalurkan barang dari produsen ke konsumen disebut …", "distribusi",
+     ["produksi", "konsumsi", "barter"],
+     "Distribusi mengantarkan barang agar sampai ke tangan pembeli; pelakunya disebut distributor."),
+    ("Kegiatan memakai atau menghabiskan nilai guna barang dan jasa disebut …", "konsumsi",
+     ["produksi", "distribusi", "ekspor"],
+     "Konsumsi dilakukan oleh konsumen saat menggunakan barang atau jasa untuk memenuhi kebutuhan."),
+    ("Siswa yang membeli dan memakan bakso di kantin sekolah berperan sebagai …", "konsumen",
+     ["produsen", "distributor", "petani"],
+     "Pembeli yang menggunakan atau menikmati barang/jasa disebut konsumen."),
+    ("Contoh transaksi jual beli berupa JASA (bukan barang berwujud) adalah …",
+     "membayar tukang cukur rambut atau dokter",
+     ["membeli buku tulis di toko", "membeli beras di pasar", "membeli pensil di koperasi"],
+     "Jasa adalah layanan keahlian yang manfaatnya dirasakan langsung, seperti cukur rambut atau jasa antar."),
+    ("Hal yang harus diperhatikan penjual agar dipercaya pembeli adalah …",
+     "jujur dalam menimbang dan menjelaskan kondisi barang",
+     ["menyembunyikan barang rusak", "mengurangi takaran timbangan", "menolak memberikan kembalian"],
+     "Kejujuran penjual membuat pembeli merasa aman dan mau kembali berbelanja."),
+    ("Hal yang menjadi kewajiban pembeli setelah menyepakati harga barang adalah …",
+     "membayar sesuai harga yang telah disepakati",
+     ["membawa barang tanpa membayar", "merusak kemasan barang di rak", "menolak menerima barang bagus"],
+     "Pembeli berkewajiban membayar harga barang sesuai kesepakatan."),
+    ("Keuntungan berbelanja di toko daring (online) adalah …",
+     "praktis karena bisa memesan dari rumah kapan saja",
+     ["barang dapat langsung disentuh sebelum dibeli", "tidak perlu alamat pengiriman", "selalu gratis tanpa bayar"],
+     "Belanja daring menghemat waktu dan tenaga karena cukup lewat perangkat terhubung internet."),
+    ("Hal yang perlu diwaspadai saat berbelanja di toko daring (online) adalah …",
+     "memastikan toko terpercaya dan membaca deskripsi serta ulasan pembeli",
+     ["langsung membeli tanpa melihat harga", "membagikan kata sandi kepada penjual", "tidak memeriksa ukuran barang"],
+     "Memeriksa ulasan dan deskripsi mencegah kekecewaan atau penipuan saat belanja online."),
+]
+
+
+# ====================================== Bab 1 · cara cerdas berbelanja & menabung
+
+SIKAP_BELANJA = {
+    "cerdas dan bijak": [
+        "membuat daftar belanja sebelum pergi ke pasar atau toko",
+        "memeriksa tanggal kedaluwarsa sebelum membeli makanan kemasan",
+        "membandingkan harga dan kualitas barang terlebih dahulu",
+        "mendahulukan barang yang dibutuhkan daripada sekadar diinginkan",
+        "menghitung ulang total belanja dan uang kembalian",
+        "menyisihkan sebagian uang saku untuk ditabung",
+        "membawa tas belanja sendiri agar hemat dan ramah lingkungan",
+        "memeriksa keutuhan kemasan dan kondisi barang sebelum membayar",
+        "berbelanja sesuai anggaran uang yang sudah disiapkan",
+        "menolak membeli barang diskon yang sebenarnya tidak dibutuhkan",
+    ],
+    "boros atau kurang tepat": [
+        "membeli semua makanan ringan yang dilihat tanpa daftar belanja",
+        "langsung membeli barang hanya karena sedang diskon besar padahal tidak perlu",
+        "tidak pernah mengecek tanggal kedaluwarsa makanan yang dibeli",
+        "menghabiskan seluruh uang saku setiap hari untuk jajan",
+        "membeli barang mahal hanya untuk meniru teman",
+        "mengambil barang tanpa melihat label harga terlebih dahulu",
+        "tidak memeriksa uang kembalian setelah membayar di kasir",
+        "membeli mainan baru padahal uangnya disiapkan untuk membeli buku sekolah",
+        "tergoda iklan menarik tanpa memeriksa kegunaan barangnya",
+        "berutang kepada teman demi membeli barang yang tidak penting",
+    ],
+}
+
+p_sikap_belanja = _pilih_satu(
+    SIKAP_BELANJA, "Berikut ini yang merupakan sikap berbelanja yang {nama} adalah …",
+    lambda nama, benar: f'"{benar.capitalize()}" termasuk sikap berbelanja yang {nama}.')
+
+
+def p_hitung_belanja(r):
+    mode = r.randrange(3)
+    if mode == 0:
+        benda = r.choice(["buku tulis", "pensil warna", "tempat pensil", "botol minum", "penggaris"])
+        h_murah = r.randint(4, 15) * 500
+        selisih = r.choice([500, 1000, 1500, 2000, 2500])
+        h_mahal = h_murah + selisih
+        return angka(
+            r, f"Toko A menjual {benda} seharga Rp{fmt(h_mahal)}, sedangkan Toko B menjual {benda} "
+               f"dengan kualitas sama seharga Rp{fmt(h_murah)}. Penghematan jika membeli di Toko B adalah …",
+            selisih, f"Rp{fmt(h_mahal)} − Rp{fmt(h_murah)} = Rp{fmt(selisih)}.",
+            salah=[selisih + 500, selisih + 1000, h_murah, h_mahal], awalan="Rp", langkah=[500, 1000])
+    if mode == 1:
+        bayar = r.choice([10000, 20000, 50000])
+        harga = r.randint(3, bayar // 500 - 2) * 500
+        kembali = bayar - harga
+        return angka(
+            r, f"Rani membayar belanjaan seharga Rp{fmt(harga)} dengan uang Rp{fmt(bayar)}. "
+               f"Agar cermat berbelanja, uang kembalian yang harus ia terima adalah …",
+            kembali, f"Rp{fmt(bayar)} − Rp{fmt(harga)} = Rp{fmt(kembali)}.",
+            salah=[kembali + 500, kembali + 1000, kembali - 500 if kembali >= 500 else kembali + 2000, harga],
+            awalan="Rp", langkah=[500, 1000, 2000])
+    saku = r.choice([5000, 6000, 8000, 10000, 12000])
+    jajan = r.randint(3, saku // 500 - 2) * 500
+    tabung = saku - jajan
+    hari = r.randint(4, 10)
+    total = tabung * hari
+    return angka(
+        r, f"Uang saku Beni Rp{fmt(saku)} per hari. Ia memakai Rp{fmt(jajan)} dan menabung sisanya. "
+           f"Jumlah tabungan Beni setelah {hari} hari adalah …",
+        total, f"Tabungan per hari = Rp{fmt(saku)} − Rp{fmt(jajan)} = Rp{fmt(tabung)}. "
+               f"Selama {hari} hari = {hari} × Rp{fmt(tabung)} = Rp{fmt(total)}.",
+        salah=[tabung, jajan * hari, total + tabung, total - tabung], awalan="Rp", langkah=[500, 1000, 2000])
+
+
+_BELANJA_CERDAS = [
+    ("Langkah pertama yang sebaiknya dilakukan sebelum berangkat berbelanja adalah …",
+     "membuat daftar belanja sesuai kebutuhan",
+     ["membawa semua tabungan untuk dihabiskan", "membeli barang termahal", "menonton iklan sebanyak-banyaknya"],
+     "Daftar belanja membantu kita fokus membeli barang yang benar-benar diperlukan."),
+    ("Mengapa kita harus memeriksa tanggal kedaluwarsa sebelum membeli makanan atau minuman kemasan?",
+     "agar makanan aman dikonsumsi dan belum basi",
+     ["agar harganya menjadi lebih mahal", "supaya kemasannya tampak bagus", "untuk mengetahui nama kasir"],
+     "Makanan yang melewati tanggal kedaluwarsa sudah tidak layak dan dapat membahayakan kesehatan."),
+    ("Jika sebuah kemasan susu kotak tampak kembung, bocor, atau penyok parah, sikap pembeli yang cerdas adalah …",
+     "tidak membelinya dan memilih kemasan yang masih utuh",
+     ["tetap membelinya karena murah", "langsung meminumnya di toko", "menyembunyikannya di rak lain"],
+     "Kemasan yang rusak dapat menandakan isi di dalamnya sudah tercemar atau rusak."),
+    ("Tujuan membandingkan harga dan kualitas barang di beberapa toko sebelum membeli adalah …",
+     "mendapatkan barang berkualitas baik dengan harga yang wajar",
+     ["menghabiskan waktu di pasar", "selalu membeli barang yang paling mahal", "membeli barang yang rusak"],
+     "Pembeli cerdas memilih kualitas terbaik yang sesuai dengan anggaran."),
+    ("Saat melihat tulisan 'DISKON 50%' pada barang yang tidak kita butuhkan, sikap yang bijak adalah …",
+     "tidak membelinya karena bukan kebutuhan",
+     ["langsung membeli sebanyak mungkin", "meminjam uang agar bisa beli", "menggunakan uang bayar sekolah"],
+     "Diskon tidak membuat kita hemat jika barangnya sebenarnya tidak diperlukan."),
+    ("Setelah membayar belanjaan di kasir, kebiasaan cermat yang perlu dilakukan adalah …",
+     "memeriksa struk dan menghitung uang kembalian",
+     ["langsung membuang uang kembalian", "pergi tanpa mengecek barang", "merobek kemasan di kasir"],
+     "Memeriksa struk dan kembalian memastikan tidak ada kesalahan hitung."),
+    ("Cara bijak mengelola uang saku yang diberikan orang tua adalah …",
+     "membeli jajan secukupnya dan menyisihkan sebagian untuk ditabung",
+     ["menghabiskan semuanya di jam istirahat pertama", "membeli mainan setiap hari", "tidak pernah mencatat pengeluaran"],
+     "Menyisihkan sebagian uang saku melatih kebiasaan hemat dan disiplin sejak kecil."),
+    ("Manfaat menabung sejak usia sekolah dasar adalah …",
+     "memiliki cadangan uang untuk kebutuhan mendesak atau masa depan",
+     ["uang menjadi cepat habis", "membuat kita semakin boros", "tidak bisa membeli kebutuhan pokok"],
+     "Tabungan membantu memenuhi kebutuhan penting tanpa harus membebani orang lain."),
+    ("Menabung dalam jumlah besar paling aman dilakukan di …", "bank",
+     ["halaman rumah", "kolong meja kelas", "saku celana"],
+     "Bank memiliki sistem keamanan dan pencatatan yang baik untuk menyimpan uang."),
+    ("Mencatat uang masuk dan uang keluar setiap minggu bermanfaat agar kita …",
+     "mengetahui ke mana uang dibelanjakan dan bisa mengendalikan pengeluaran",
+     ["bisa berbelanja tanpa batas", "melupakan harga barang", "menghabiskan tabungan lebih cepat"],
+     "Catatan keuangan sederhana membantu mengevaluasi pengeluaran yang kurang perlu."),
+    ("Membawa bekal makanan dan air minum dari rumah ke sekolah merupakan contoh sikap …",
+     "hemat dan sehat dalam mengelola uang jajan",
+     ["boros dan berlebihan", "tidak suka berbagi", "melanggar aturan"],
+     "Membawa bekal menghemat uang jajan sekaligus menjaga kebersihan makanan."),
+    ("Membeli barang dengan mempertimbangkan manfaat jangka panjangnya berarti mengutamakan …",
+     "kualitas dan kegunaan barang", ["kemasan yang berkilau saja", "merek paling mahal", "iklan yang paling ramai"],
+     "Barang berkualitas baik lebih awet sehingga lebih hemat dalam jangka panjang."),
+    ("Pada kemasan makanan yang aman di Indonesia biasanya tercantum izin edar dari …", "BPOM",
+     ["BMKG", "DPRD", "KPU"],
+     "BPOM (Badan Pengawas Obat dan Makanan) memastikan makanan dan obat aman beredar."),
+    ("Istilah 'Exp. Date' atau 'Baik digunakan sebelum' pada kemasan makanan menunjukkan …",
+     "batas waktu aman makanan untuk dikonsumsi",
+     ["tanggal makanan mulai dijual", "harga jual tertinggi", "berat bersih kemasan"],
+     "Exp. Date adalah tanggal kedaluwarsa produk."),
+    ("Jika ingin membeli sepeda baru yang harganya cukup mahal, cara bijak yang sebaiknya dilakukan anak adalah …",
+     "menabung sedikit demi sedikit secara rutin sampai uangnya cukup",
+     ["memaksa orang tua membeli hari itu juga", "mengambil uang tabungan teman", "menghabiskan uang jajan untuk mainan lain"],
+     "Menabung untuk mencapai tujuan melatih kesabaran dan tanggung jawab finansial."),
+    ("Saat membeli buah atau sayur di pasar, cara cerdas memilihnya adalah …",
+     "memilih yang segar, bersih, dan tidak busuk",
+     ["memilih yang paling layu", "tidak melihat kondisinya sama sekali", "membeli jauh melebihi kebutuhan hingga busuk"],
+     "Membeli bahan segar secukupnya mencegah pemborosan makanan."),
+]
 
 
 # ============================================================ Bab 2 · mengenal peta
@@ -732,6 +1279,697 @@ _PEMDA = [
 ]
 
 
+# ===================================== Bab 3 · materi, wujud & sifat benda
+
+WUJUD_MATERI = {
+    "zat padat": [
+        "batu", "pensil kayu", "buku tulis", "meja besi", "penghapus karet",
+        "es batu", "kelereng kaca", "sendok logam", "kursi plastik", "papan tulis",
+    ],
+    "zat cair": [
+        "air minum", "minyak goreng", "kecap manis", "susu cair", "sirup",
+        "bensin", "air hujan", "madu", "alkohol cair", "air sungai",
+    ],
+    "zat gas": [
+        "udara di dalam balon", "oksigen yang kita hirup", "uap air", "asap pembakaran",
+        "gas elpiji di dalam tabung", "angin", "karbon dioksida", "aroma parfum di udara", "gas helium",
+    ],
+    "bukan materi (energi)": [
+        "cahaya matahari", "bunyi lonceng sekolah", "panas api unggun",
+        "sinar lampu senter", "suara musik", "gelombang radio",
+    ],
+}
+
+p_golong_wujud = _golongkan(
+    WUJUD_MATERI, "Berdasarkan wujudnya, {contoh} termasuk …",
+    lambda nama, contoh: f"{contoh.capitalize()} termasuk {nama}.")
+
+p_contoh_wujud = _pilih_satu(
+    WUJUD_MATERI, "Berikut ini yang merupakan contoh {nama} adalah …",
+    lambda nama, benar: f"{benar.capitalize()} adalah contoh {nama}.")
+
+
+SIFAT_WUJUD = {
+    "padat": [
+        "bentuknya tetap meskipun dipindahkan ke wadah yang berbeda",
+        "volumenya tetap dan tidak mengikuti bentuk wadahnya",
+        "dapat digenggam secara langsung dan bentuknya hanya berubah jika diberi gaya",
+        "tidak dapat mengalir seperti air",
+        "bentuk dan ukurannya selalu tetap saat diletakkan di meja maupun di kotak",
+        "tidak menempati seluruh ruang kosong seperti udara",
+    ],
+    "cair": [
+        "bentuknya selalu berubah mengikuti bentuk wadahnya, tetapi volumenya tetap",
+        "mengalir dari tempat yang tinggi ke tempat yang lebih rendah",
+        "permukaan zat yang tenang selalu mendatar meskipun wadahnya dimiringkan",
+        "dapat meresap melalui celah-celah kecil (kapilaritas)",
+        "menekan ke segala arah di dalam wadahnya",
+        "volumenya tetap meskipun dipindahkan dari gelas ke mangkuk",
+    ],
+    "gas": [
+        "bentuk dan volumenya selalu berubah mengisi seluruh ruang wadahnya",
+        "menekan ke segala arah sehingga membuat balon mengembang merata",
+        "umumnya tidak terlihat oleh mata, tetapi dapat dirasakan dan memiliki massa",
+        "mudah menyebar memenuhi seluruh ruangan yang terbuka",
+        "volumenya dapat dimampatkan ke dalam tabung bertekanan",
+        "mengisi penuh ruangan berbentuk apa pun tempat ia berada",
+    ],
+}
+
+p_sifat_wujud = _pilih_satu(
+    SIFAT_WUJUD, "Berikut ini yang merupakan sifat benda berwujud {nama} adalah …",
+    lambda nama, benar: f'"{benar.capitalize()}" adalah sifat benda berwujud {nama}.')
+
+
+_MATERI_WUJUD = [
+    ("Segala sesuatu yang memiliki massa dan menempati ruang (memiliki volume) disebut …", "materi atau zat",
+     ["energi", "cahaya", "bayangan"],
+     "Materi (zat) selalu mempunyai massa dan menempati ruang."),
+    ("Banyaknya bahan penyusun suatu benda yang diukur dengan timbangan atau neraca disebut …", "massa",
+     ["volume", "suhu", "warna"],
+     "Massa menunjukkan banyaknya materi dalam benda; satuannya gram atau kilogram."),
+    ("Ukuran banyaknya ruang yang ditempati oleh suatu benda disebut …", "volume",
+     ["massa", "gaya", "arah"],
+     "Volume adalah besarnya ruang yang ditempati benda; pada zat cair biasa diukur dalam liter atau mililiter."),
+    ("Alat yang digunakan untuk mengukur volume zat cair secara tepat adalah …", "gelas ukur",
+     ["penggaris", "kompas", "termometer"],
+     "Gelas ukur memiliki skala mililiter (ml) untuk membaca volume zat cair."),
+    ("Alat yang digunakan untuk mengukur massa suatu benda adalah …", "neraca atau timbangan",
+     ["gelas ukur", "meteran", "jam pasir"],
+     "Massa benda diukur dengan timbangan atau neraca."),
+    ("Cahaya matahari dan bunyi tidak termasuk materi karena …",
+     "tidak memiliki massa dan tidak menempati ruang",
+     ["berwujud sangat keras", "memiliki volume sangat besar", "dapat ditimbang dengan neraca"],
+     "Cahaya, panas, dan bunyi adalah energi, bukan materi."),
+    ("Balon yang ditiup menjadi mengembang dan lebih berat daripada balon kempis. Ini membuktikan udara …",
+     "menempati ruang dan memiliki massa",
+     ["bukan merupakan materi", "berwujud benda padat", "tidak memiliki berat sama sekali"],
+     "Udara (gas) termasuk materi karena menempati ruang di dalam balon dan memiliki massa."),
+    ("Tiga wujud zat yang utama di sekitar kita adalah …", "padat, cair, dan gas",
+     ["keras, lunak, dan panas", "besar, sedang, dan kecil", "air, api, dan cahaya"],
+     "Zat dibedakan menjadi tiga wujud: padat, cair, dan gas."),
+    ("Sebuah pensil dipindahkan dari meja ke dalam gelas. Bentuk pensil tidak berubah karena pensil berwujud …",
+     "padat", ["cair", "gas", "uap"],
+     "Benda padat memiliki bentuk dan volume yang tetap meskipun wadahnya berpindah."),
+    ("Air dari botol dituangkan ke dalam mangkuk. Bentuk air berubah seperti mangkuk, tetapi volumenya …",
+     "tetap", ["bertambah dua kali lipat", "berkurang setengahnya", "hilang sama sekali"],
+     "Zat cair bentuknya mengikuti wadah, sedangkan volumenya tetap."),
+    ("Peristiwa air meresap ke atas melalui sumbu kompor atau tisu menunjukkan sifat zat cair, yaitu …",
+     "kapilaritas (meresap melalui celah kecil)",
+     ["membeku cepat", "berbentuk tetap", "menyublim"],
+     "Kapilaritas adalah kemampuan zat cair meresap naik melalui pori-pori atau celah sempit."),
+    ("Ketika botol berisi air dimiringkan, permukaan air yang tenang akan selalu terlihat …", "mendatar",
+     ["miring mengikuti dinding botol", "tegak lurus ke atas", "berbentuk kerucut"],
+     "Salah satu sifat zat cair adalah permukaan yang tenang selalu datar."),
+    ("Air sungai mengalir dari daerah pegunungan menuju laut karena sifat zat cair yaitu …",
+     "mengalir dari tempat tinggi ke tempat rendah",
+     ["mengalir dari tempat rendah ke tempat tinggi", "berbentuk tetap seperti batu", "mengisi seluruh langit"],
+     "Akibat gravitasi, zat cair selalu mengalir dari tempat tinggi ke tempat yang lebih rendah."),
+    ("Air yang memancar keluar dari lubang-lubang kecil di sisi botol plastik membuktikan zat cair …",
+     "menekan ke segala arah", ["hanya menekan ke atas", "tidak memiliki massa", "bentuknya selalu tetap"],
+     "Zat cair memberikan tekanan ke segala arah di dalam wadah."),
+    ("Saat ibu menyemprotkan pengharum ruangan di sudut kamar, wanginya segera tercium ke seluruh kamar karena sifat gas …",
+     "mengisi dan menyebar ke seluruh ruangan",
+     ["bentuknya selalu tetap", "volumenya tidak bisa berubah", "hanya tinggal di satu titik"],
+     "Gas bergerak bebas memenuhi seluruh ruang yang tersedia."),
+    ("Benda padat seperti plastisin atau tanah liat dapat berubah bentuk apabila …",
+     "diberi gaya seperti ditekan atau dibentuk",
+     ["dibiarkan diam di atas meja", "dipindahkan ke wadah lain tanpa ditekan", "dilihat dari jauh"],
+     "Bentuk benda padat tetap, tetapi dapat diubah dengan perlakuan atau gaya."),
+    ("Ketika sebuah batu dimasukkan ke gelas berisi air, permukaan air naik karena batu …",
+     "menempati ruang (memiliki volume)",
+     ["berubah menjadi gas", "tidak memiliki massa", "menyerap semua air"],
+     "Kenaikan permukaan air menunjukkan volume ruang yang ditempati batu."),
+    ("Satuan yang biasa digunakan untuk menyatakan volume air kemasan adalah …", "mililiter (ml) atau liter",
+     ["kilometer (km)", "detik", "derajat"],
+     "Volume zat cair umumnya dinyatakan dalam mililiter (ml) atau liter (l)."),
+]
+
+
+# =================================================== Bab 3 · sifat partikel zat
+
+def _kotak_partikel(wujud):
+    """Gambar kotak susunan partikel zat padat, cair, atau gas."""
+    isi = '<rect x="52" y="18" width="116" height="114" rx="8" fill="#fafbff" stroke="#1d2440" stroke-width="2.5"/>'
+    if wujud == "padat":
+        for bar in range(4):
+            for kol in range(5):
+                cx, cy = 70 + kol * 20, 44 + bar * 22
+                isi += f'<circle cx="{cx}" cy="{cy}" r="8" fill="#3b5bdb" stroke="#1d2440" stroke-width="1.2"/>'
+    elif wujud == "cair":
+        titik = [(68, 76), (90, 72), (114, 78), (138, 74), (154, 82),
+                 (74, 96), (98, 94), (122, 98), (146, 96),
+                 (66, 116), (88, 118), (112, 116), (134, 118), (154, 114)]
+        for cx, cy in titik:
+            isi += f'<circle cx="{cx}" cy="{cy}" r="7.5" fill="#4dabf7" stroke="#1d2440" stroke-width="1.2"/>'
+    else:
+        titik = [(72, 38, 86, 30), (142, 42, 154, 52), (106, 68, 94, 58),
+                 (74, 102, 86, 112), (146, 108, 134, 98), (116, 118, 128, 112)]
+        for cx, cy, ax, ay in titik:
+            isi += (f'<line x1="{cx}" y1="{cy}" x2="{ax}" y2="{ay}" stroke="#d6394a" stroke-width="1.5"/>'
+                    f'<circle cx="{cx}" cy="{cy}" r="7" fill="#ffd43b" stroke="#1d2440" stroke-width="1.2"/>')
+    return _svg(isi)
+
+
+_GAMBAR_PARTIKEL_INFO = {
+    "padat": (
+        "zat padat (seperti batu atau kayu)",
+        "sangat rapat, teratur, dan hanya bergetar di tempatnya",
+        "Pada zat padat, partikel tersusun sangat rapat dan teratur sehingga bentuknya tetap.",
+    ),
+    "cair": (
+        "zat cair (seperti air atau minyak)",
+        "agak renggang, kurang teratur, dan dapat berpindah tempat (mengalir)",
+        "Pada zat cair, partikel agak renggang sehingga dapat bergerak saling bergeser dan mengalir.",
+    ),
+    "gas": (
+        "zat gas (seperti udara atau uap air)",
+        "sangat berjauhan, tidak teratur, dan bergerak bebas ke segala arah",
+        "Pada zat gas, partikel sangat berjauhan dan bergerak bebas memenuhi seluruh wadah.",
+    ),
+}
+
+
+def p_gambar_partikel(r):
+    wujud = r.choice(["padat", "cair", "gas"])
+    label, sifat, bahas = _GAMBAR_PARTIKEL_INFO[wujud]
+    if r.random() < 0.5:
+        salah = [v[0] for k, v in _GAMBAR_PARTIKEL_INFO.items() if k != wujud] + ["energi cahaya (bukan zat)"]
+        soal = teks_pilihan(
+            r, "Perhatikan gambar susunan partikel berikut. Susunan partikel tersebut dimiliki oleh …",
+            label, salah, bahas)
+        soal["gambar"] = _kotak_partikel(wujud)
+        return _k(soal, "partikel-gambar-wujud", wujud)
+    salah = [v[1] for k, v in _GAMBAR_PARTIKEL_INFO.items() if k != wujud] + [
+        "tidak tersusun dari partikel sama sekali"]
+    soal = teks_pilihan(
+        r, "Perhatikan gambar susunan partikel berikut. Ciri jarak dan gerak partikel pada gambar tersebut adalah …",
+        sifat, salah, bahas)
+    soal["gambar"] = _kotak_partikel(wujud)
+    return _k(soal, "partikel-gambar-sifat", wujud)
+
+
+PARTIKEL_SIFAT = {
+    "zat padat": [
+        "partikel tersusun sangat rapat dan teratur",
+        "gaya tarik-menarik antarpartikel sangat kuat",
+        "partikel tidak dapat berpindah tempat, hanya bergetar di tempatnya",
+        "jarak antarpartikel sangat dekat sehingga sulit dimampatkan",
+        "ikatan antarpartikel sangat kuat sehingga bentuk benda selalu tetap",
+        "ruang kosong di antara partikel sangat sempit",
+    ],
+    "zat cair": [
+        "jarak antarpartikel agak renggang dibanding zat padat",
+        "susunan partikel kurang teratur dan dapat saling bergeser",
+        "gaya tarik antarpartikel lebih lemah dari padat tetapi lebih kuat dari gas",
+        "partikel dapat berpindah tempat sehingga zat bisa mengalir",
+        "partikel tetap berdekatan dalam kelompoknya sehingga volumenya tetap",
+        "ikatan antarpartikel cukup lemah agar bentuknya bisa mengikuti wadah",
+    ],
+    "zat gas": [
+        "jarak antarpartikel sangat berjauhan dan tersebar luas",
+        "susunan partikel sangat tidak teratur",
+        "gaya tarik-menarik antarpartikel sangat lemah",
+        "partikel bergerak sangat bebas dan cepat ke segala arah",
+        "banyak ruang kosong antarpartikel sehingga mudah dimampatkan",
+        "partikel mudah menyebar mengisi seluruh ruangan yang ditempati",
+    ],
+}
+
+p_pilih_partikel = _pilih_satu(
+    PARTIKEL_SIFAT, "Berikut ini yang merupakan sifat partikel pada {nama} adalah …",
+    lambda nama, benar: f'"{benar.capitalize()}" adalah sifat partikel pada {nama}.')
+
+
+_BENDA_PARTIKEL = [
+    ("batu", "padat"), ("besi", "padat"), ("kayu", "padat"), ("es batu", "padat"),
+    ("pensil", "padat"), ("kelereng", "padat"),
+    ("air minum", "cair"), ("minyak goreng", "cair"), ("sirup", "cair"), ("susu cair", "cair"),
+    ("kecap", "cair"), ("air hujan", "cair"),
+    ("udara di dalam balon", "gas"), ("uap air", "gas"), ("oksigen", "gas"),
+    ("asap", "gas"), ("gas elpiji", "gas"), ("aroma parfum di udara", "gas"),
+]
+
+
+def p_partikel_benda(r):
+    benda, wujud = r.choice(_BENDA_PARTIKEL)
+    sifat = _GAMBAR_PARTIKEL_INFO[wujud][1]
+    salah = [v[1] for k, v in _GAMBAR_PARTIKEL_INFO.items() if k != wujud] + [
+        "diam membeku di luar wadah tanpa saling berinteraksi"]
+    return teks_pilihan(
+        r, f"Susunan dan gerak partikel penyusun {benda} adalah …", sifat, salah,
+        f"{benda.capitalize()} berwujud {wujud}, sehingga partikelnya {sifat}.")
+
+
+_PARTIKEL = [
+    ("Bagian-bagian sangat kecil yang menyusun setiap materi atau zat disebut …", "partikel",
+     ["simbol", "skala", "bayangan"],
+     "Semua zat (padat, cair, gas) tersusun dari partikel-partikel yang sangat kecil."),
+    ("Zat yang memiliki gaya tarik-menarik antarpartikel paling kuat adalah zat …", "padat",
+     ["cair", "gas", "uap"],
+     "Gaya tarik antarpartikel paling kuat ada pada zat padat sehingga bentuknya kokoh dan tetap."),
+    ("Zat yang memiliki gaya tarik-menarik antarpartikel paling lemah adalah zat …", "gas",
+     ["padat", "cair", "logam"],
+     "Gaya tarik antarpartikel gas sangat lemah sehingga partikelnya bergerak bebas ke segala arah."),
+    ("Zat yang jarak antarpartikelnya paling berjauhan adalah zat …", "gas",
+     ["padat", "cair", "es"],
+     "Partikel zat gas letaknya paling berjauhan dan tersebar memenuhi seluruh ruangan."),
+    ("Zat yang susunan partikelnya paling teratur dan rapat adalah zat …", "padat",
+     ["cair", "gas", "asap"],
+     "Partikel zat padat tersusun rapat dan teratur sehingga sulit berubah bentuk."),
+    ("Mengapa benda padat seperti batu atau kayu bentuknya selalu tetap?",
+     "karena partikelnya tersusun sangat rapat dan tidak dapat berpindah tempat",
+     ["karena partikelnya sangat berjauhan", "karena tidak memiliki partikel", "karena partikelnya bergerak bebas ke udara"],
+     "Ikatan antarpartikel zat padat sangat kuat sehingga partikel hanya bergetar di tempat."),
+    ("Mengapa zat cair seperti air dapat mengalir dan mengikuti bentuk wadahnya?",
+     "karena partikelnya agak renggang dan dapat bergerak saling bergeser",
+     ["karena partikelnya terkunci rapat", "karena tidak memiliki gaya tarik sama sekali", "karena air tidak punya partikel"],
+     "Partikel zat cair dapat berpindah tempat satu sama lain sehingga bisa mengalir."),
+    ("Mengapa aroma masakan dari dapur cepat tercium sampai ke ruang tamu?",
+     "karena partikel gas bergerak sangat bebas dan menyebar ke segala arah",
+     ["karena partikel gas diam di tempat", "karena partikel gas tersusun sangat rapat", "karena bau adalah benda padat"],
+     "Gerak bebas partikel gas membuat aroma menyebar cepat di udara."),
+    ("Mengapa udara di dalam pompa sepeda mudah ditekan (dimampatkan) dibanding balok kayu?",
+     "karena jarak antarpartikel gas sangat renggang sehingga masih banyak ruang kosong",
+     ["karena partikel gas lebih keras daripada kayu", "karena kayu tidak punya partikel", "karena gas tidak menempati ruang"],
+     "Ruang kosong antarpartikel gas sangat luas sehingga mudah didekatkan saat ditekan."),
+    ("Gerak partikel pada benda padat adalah …", "hanya bergetar di tempatnya",
+     ["terbang bebas ke seluruh ruangan", "mengalir dari atas ke bawah", "hilang saat diletakkan"],
+     "Partikel padat tidak berpindah posisi, hanya bergetar di kedudukannya."),
+    ("Urutan kerapatan partikel dari yang paling rapat ke yang paling renggang adalah …",
+     "padat, cair, gas", ["gas, cair, padat", "cair, padat, gas", "gas, padat, cair"],
+     "Partikel paling rapat pada padat, agak renggang pada cair, dan paling renggang pada gas."),
+    ("Urutan kekuatan gaya tarik antarpartikel dari yang paling lemah ke yang paling kuat adalah …",
+     "gas, cair, padat", ["padat, cair, gas", "cair, gas, padat", "padat, gas, cair"],
+     "Gaya tarik paling lemah pada gas, sedang pada cair, dan paling kuat pada padat."),
+    ("Ketika suatu zat dipanaskan, gerak partikel penyusunnya akan menjadi …",
+     "lebih cepat dan jaraknya semakin merenggang",
+     ["berhenti sama sekali", "semakin rapat dan membeku", "hilang tak bersisa"],
+     "Kalor menambah energi gerak partikel sehingga partikel bergerak lebih cepat dan merenggang."),
+    ("Ketika suatu zat didinginkan terus-menerus, gerak partikel penyusunnya akan menjadi …",
+     "lebih lambat dan jaraknya semakin mendekat",
+     ["lebih cepat dan terbang bebas", "semakin menjauh", "berubah menjadi cahaya"],
+     "Saat kalor dilepas, gerak partikel melambat sehingga jaraknya makin rapat."),
+    ("Sifat partikel yang menyebabkan volume zat cair tetap meskipun wadahnya diganti adalah …",
+     "partikel tetap saling berdekatan walau bisa bergeser",
+     ["partikel terpisah sangat jauh", "partikel tidak bisa bergerak", "partikel terus bertambah banyak"],
+     "Partikel zat cair masih saling tarik-menarik cukup kuat sehingga volumenya tetap."),
+    ("Mengapa kita dapat dengan mudah menggerakkan tangan di udara, tetapi tidak bisa menembus tembok?",
+     "karena partikel udara sangat renggang, sedangkan partikel tembok sangat rapat",
+     ["karena udara tidak terdiri dari partikel", "karena partikel tembok sangat berjauhan", "karena udara lebih berat dari tembok"],
+     "Jarak antarpartikel gas yang renggang mudah dilalui, sedangkan partikel padat sangat rapat."),
+]
+
+
+# =================================================== Bab 3 · perubahan wujud zat
+
+# nama: (asal, akhir, kalor, contoh-contoh)
+PERUBAHAN = {
+    "mencair": ("padat", "cair", "menyerap kalor", [
+        "es batu yang dibiarkan di ruang terbuka berubah menjadi air",
+        "mentega yang dipanaskan di wajan meleleh menjadi cair",
+        "lilin yang dinyalakan meleleh di sekitar sumbunya",
+        "es krim yang meleleh saat terkena udara panas",
+        "cokelat batangan yang dipanaskan hingga menjadi cair",
+    ]),
+    "membeku": ("cair", "padat", "melepas kalor", [
+        "air yang dimasukkan ke dalam freezer berubah menjadi es batu",
+        "adonan agar-agar cair yang didinginkan hingga mengeras",
+        "lelehan lilin yang kembali mengeras setelah api padam",
+        "minyak goreng yang menggumpal saat suhu sangat dingin",
+        "cairan gula merah panas yang dicetak lalu mengeras menjadi gula jawa",
+    ]),
+    "menguap": ("cair", "gas", "menyerap kalor", [
+        "baju basah yang dijemur di bawah sinar matahari menjadi kering",
+        "air yang direbus hingga mendidih mengeluarkan uap air",
+        "genangan air hujan di jalanan mengering saat hari cerah",
+        "bensin atau alkohol dalam botol terbuka lama-kelamaan berkurang dan habis",
+        "air laut di tambak mengering terkena panas matahari saat pembuatan garam",
+    ]),
+    "mengembun": ("gas", "cair", "melepas kalor", [
+        "munculnya titik-titik air di bagian luar gelas yang berisi es",
+        "terbentuknya embun pada dedaunan di pagi hari",
+        "kaca jendela mobil bagian dalam menjadi basah atau berkabut saat hujan",
+        "munculnya titik-titik air di bagian dalam tutup panci saat memasak air",
+        "uap air di udara dingin berubah menjadi titik-titik air penyusun awan",
+    ]),
+    "menyublim": ("padat", "gas", "menyerap kalor", [
+        "kapur barus (kamper) di lemari pakaian lama-kelamaan mengecil dan habis",
+        "pengharum ruangan berbentuk padat lama-kelamaan mengecil dan habis",
+        "es kering (dry ice) langsung mengeluarkan asap putih tanpa menjadi cair dulu",
+        "kamper kamar mandi yang menyusut dan menyebarkan bau wangi ke udara",
+        "butiran yodium padat yang dipanaskan langsung berubah menjadi gas ungu",
+    ]),
+    "mengkristal": ("gas", "padat", "melepas kalor", [
+        "terbentuknya bunga es (salju tipis) pada dinding dalam freezer",
+        "uap air di awan bersuhu sangat dingin berubah langsung menjadi butiran salju",
+        "asap knalpot atau asap pembakaran berubah menjadi kerak jelaga padat",
+        "uap kapur barus yang didinginkan kembali membentuk kristal padat",
+        "embun beku (frost) berupa kristal es tipis di permukaan daun saat suhu di bawah nol",
+    ]),
+}
+
+_CONTOH_UBAH = {nama: info[3] for nama, info in PERUBAHAN.items()}
+
+p_golong_ubah = _golongkan(
+    _CONTOH_UBAH, 'Peristiwa "{contoh}" merupakan contoh perubahan wujud …',
+    lambda nama, contoh: f"Peristiwa tersebut adalah {nama} (dari {PERUBAHAN[nama][0]} menjadi {PERUBAHAN[nama][1]}).")
+
+p_contoh_ubah = _pilih_satu(
+    _CONTOH_UBAH, "Berikut ini yang merupakan contoh peristiwa {nama} adalah …",
+    lambda nama, benar: f'"{benar.capitalize()}" adalah contoh {nama} ({PERUBAHAN[nama][0]} → {PERUBAHAN[nama][1]}).')
+
+
+def p_ubah_arah(r):
+    nama = r.choice(list(PERUBAHAN))
+    asal, akhir, kalor, _ = PERUBAHAN[nama]
+    if r.random() < 0.5:
+        return teks_pilihan(
+            r, f"Perubahan wujud dari zat {asal} menjadi zat {akhir} disebut …", nama,
+            r.sample([n for n in PERUBAHAN if n != nama], 3),
+            f"{nama.capitalize()} adalah perubahan wujud dari {asal} menjadi {akhir} ({kalor}).")
+    pasangan = f"{asal} menjadi {akhir}"
+    lain = [f"{a} menjadi {b}" for n, (a, b, _, _) in PERUBAHAN.items() if n != nama]
+    return teks_pilihan(
+        r, f"Pada peristiwa {nama}, wujud zat berubah dari …", pasangan, r.sample(lain, 3),
+        f"{nama.capitalize()} mengubah wujud zat dari {asal} menjadi {akhir}.")
+
+
+def p_kalor_ubah(r):
+    serap = [n for n, v in PERUBAHAN.items() if v[2] == "menyerap kalor"]
+    lepas = [n for n, v in PERUBAHAN.items() if v[2] == "melepas kalor"]
+    if r.random() < 0.5:
+        butuh_serap = r.random() < 0.5
+        if butuh_serap:
+            jawab, salah = r.choice(serap), lepas
+            tanya = "Perubahan wujud berikut yang terjadi karena MENYERAP kalor (memerlukan panas) adalah …"
+            bahas = f"{jawab.capitalize()} memerlukan/menyerap kalor (sama seperti {', '.join(serap)})."
+        else:
+            jawab, salah = r.choice(lepas), serap
+            tanya = "Perubahan wujud berikut yang terjadi karena MELEPAS kalor (pendinginan) adalah …"
+            bahas = f"{jawab.capitalize()} terjadi saat zat melepas kalor (sama seperti {', '.join(lepas)})."
+        return _k(teks_pilihan(r, tanya, jawab, salah, bahas), "kalor-pilih", butuh_serap, jawab)
+    nama = r.choice(list(PERUBAHAN))
+    asal, akhir, kalor, _ = PERUBAHAN[nama]
+    lawan = "melepas kalor" if kalor == "menyerap kalor" else "menyerap kalor"
+    return teks_pilihan(
+        r, f"Peristiwa {nama} ({asal} menjadi {akhir}) terjadi karena zat …", kalor,
+        [lawan, "tidak berubah suhunya sama sekali", "kehilangan seluruh massanya"],
+        f"{nama.capitalize()} terjadi karena zat {kalor}.")
+
+
+def _panah(x1, y1, x2, y2, warna, lebar):
+    """Garis berujung panah tanpa <defs> agar aman saat beberapa SVG tampil bersamaan."""
+    dx, dy = x2 - x1, y2 - y1
+    panjang = (dx * dx + dy * dy) ** 0.5
+    ux, uy = dx / panjang, dy / panjang
+    px, py = -uy, ux
+    ax, ay = x2 - ux * 7, y2 - uy * 7
+    p1 = f"{ax + px * 3.5:.1f},{ay + py * 3.5:.1f}"
+    p2 = f"{ax - px * 3.5:.1f},{ay - py * 3.5:.1f}"
+    return (f'<line x1="{x1}" y1="{y1}" x2="{ax:.1f}" y2="{ay:.1f}" stroke="{warna}" stroke-width="{lebar}"/>'
+            f'<polygon points="{x2:.1f},{y2:.1f} {p1} {p2}" fill="{warna}" stroke="none"/>')
+
+
+# Segitiga perubahan wujud: PADAT (kiri bawah), CAIR (kanan bawah), GAS (tengah atas)
+_PANAH_UBAH = {
+    "mencair": ((84, 114), (136, 114), (110, 100)),
+    "membeku": ((136, 128), (84, 128), (110, 140)),
+    "menguap": ((162, 102), (132, 42), (160, 66)),
+    "mengembun": ((122, 46), (150, 102), (124, 78)),
+    "menyublim": ((58, 102), (88, 42), (60, 66)),
+    "mengkristal": ((98, 46), (70, 102), (96, 78)),
+}
+
+
+def p_gambar_ubah_wujud(r):
+    nama = r.choice(list(_PANAH_UBAH))
+    asal, akhir, kalor, _ = PERUBAHAN[nama]
+    _, _, (qx, qy) = _PANAH_UBAH[nama]
+    isi = (
+        '<rect x="82" y="12" width="56" height="24" rx="8" fill="#fff3bf" stroke="#e67700" stroke-width="2"/>'
+        + _teks(110, 27, "GAS", 9)
+        + '<rect x="18" y="108" width="60" height="26" rx="8" fill="#dbe4ff" stroke="#3b5bdb" stroke-width="2"/>'
+        + _teks(48, 124, "PADAT", 9)
+        + '<rect x="142" y="108" width="60" height="26" rx="8" fill="#d0ebff" stroke="#1971c2" stroke-width="2"/>'
+        + _teks(172, 124, "CAIR", 9)
+    )
+    for k, ((a1, b1), (a2, b2), _) in _PANAH_UBAH.items():
+        if k == nama:
+            isi += _panah(a1, b1, a2, b2, "#d6394a", 2.5)
+        else:
+            isi += _panah(a1, b1, a2, b2, "#9aa5c4", 1.3)
+    isi += _tanda(qx, qy)
+    soal = teks_pilihan(
+        r, "Perhatikan diagram perubahan wujud berikut. Nama proses pada panah merah bertanda tanya adalah …",
+        nama, r.sample([n for n in PERUBAHAN if n != nama], 3),
+        f"Panah merah mengarah dari {asal} ke {akhir}, yaitu proses {nama} ({kalor}).")
+    soal["gambar"] = _svg(isi)
+    return _k(soal, "ubah-diagram", nama)
+
+
+_UBAH_WUJUD = [
+    ("Nama lain dari peristiwa mengkristal (gas menjadi padat) adalah …", "deposisi",
+     ["evaporasi", "kapilaritas", "konduksi"],
+     "Mengkristal disebut juga deposisi atau menghablur."),
+    ("Nama lain dari peristiwa mencair (padat menjadi cair) adalah …", "melebur atau meleleh",
+     ["mengembun", "menyublim", "mengkristal"],
+     "Mencair disebut juga melebur atau meleleh."),
+    ("Munculnya titik-titik air di bagian luar gelas berisi es terjadi karena …",
+     "uap air di udara sekitar gelas mendingin lalu mengembun",
+     ["air es merembes menembus dinding kaca gelas", "gelas kaca mencair", "es di dalam gelas menyublim"],
+     "Dinding gelas yang dingin menyebabkan uap air di udara sekitarnya mengembun menjadi titik air."),
+    ("Mengapa pakaian basah lebih cepat kering jika direntangkan lebar-lebar di bawah terik matahari?",
+     "karena panas matahari dan permukaan yang luas mempercepat penguapan",
+     ["karena kain menyerap es dari udara", "karena air di baju membeku", "karena baju mengalami deposisi"],
+     "Penguapan dipercepat oleh pemanasan, perluasan permukaan, dan hembusan angin."),
+    ("Cara berikut yang dapat mempercepat proses penguapan air adalah …",
+     "memanaskan air atau memperluas permukaannya",
+     ["memasukkan air ke dalam freezer", "menutup rapat wadah dan mendinginkannya", "menyimpan di tempat gelap dan dingin"],
+     "Panas, angin, dan permukaan yang luas membuat air lebih cepat menguap."),
+    ("Tiga perubahan wujud yang membutuhkan (menyerap) kalor adalah …",
+     "mencair, menguap, dan menyublim",
+     ["membeku, mengembun, dan mengkristal", "mencair, membeku, dan mengembun", "menguap, mengembun, dan membeku"],
+     "Mencair, menguap, dan menyublim terjadi saat zat menerima/menyerap panas."),
+    ("Tiga perubahan wujud yang melepaskan kalor adalah …",
+     "membeku, mengembun, dan mengkristal",
+     ["mencair, menguap, dan menyublim", "membeku, mencair, dan menguap", "menyublim, menguap, dan mengkristal"],
+     "Membeku, mengembun, dan mengkristal terjadi saat zat melepaskan panas (mendingin)."),
+    ("Kapur barus yang diletakkan di lemari lama-lama habis tanpa meninggalkan cairan karena mengalami …",
+     "penyubliman (padat langsung menjadi gas)",
+     ["pencairan (padat menjadi cair)", "pembekuan (cair menjadi padat)", "pengembunan (gas menjadi cair)"],
+     "Kapur barus berubah langsung dari padat menjadi gas yang menyebar di lemari."),
+    ("Ketika ibu memanaskan mentega di wajan, mentega berubah menjadi cair karena …",
+     "menyerap kalor dari api kompor",
+     ["melepaskan kalor ke udara", "berubah menjadi gas", "mengalami pembekuan"],
+     "Panas dari kompor diserap mentega sehingga mencair."),
+    ("Ketika lelehan lilin jatuh ke meja dan menjadi dingin, lilin kembali keras. Peristiwa ini adalah …",
+     "membeku karena melepas kalor",
+     ["mencair karena menyerap kalor", "menguap karena panas", "menyublim ke udara"],
+     "Lelehan lilin cair yang melepaskan panas kembali menjadi lilin padat (membeku)."),
+    ("Pada pagi hari yang dingin, daun-daun di halaman sering tampak basah oleh titik air. Proses ini adalah …",
+     "mengembun", ["menguap", "mencair", "menyublim"],
+     "Uap air di udara malam yang dingin mengembun menjadi titik-titik embun di daun."),
+    ("Saat air dipanaskan terus-menerus hingga suhu 100°C, air akan …",
+     "mendidih dan menguap dengan cepat",
+     ["membeku menjadi es", "menyublim menjadi padat", "berubah menjadi kristal"],
+     "Titik didih air adalah 100°C; pada suhu ini penguapan terjadi di seluruh bagian air."),
+    ("Titik beku air murni (suhu saat air berubah menjadi es) adalah …", "0°C",
+     ["100°C", "50°C", "37°C"],
+     "Air murni membeku pada suhu 0°C dan mendidih pada suhu 100°C."),
+    ("Peristiwa yang terjadi pada pembuatan es lilin dari sirup cair di dalam lemari es adalah …",
+     "membeku", ["mencair", "menguap", "menyublim"],
+     "Sirup cair melepas kalor di freezer sehingga membeku menjadi es lilin padat."),
+]
+
+
+# ============================================== Bab 3 · proses terjadinya hujan
+
+TAHAP_HUJAN = {
+    "evaporasi": "penguapan air dari laut, sungai, dan danau ke udara karena panas matahari",
+    "transpirasi": "penguapan air yang berasal dari permukaan daun tumbuhan ke udara",
+    "kondensasi": "pengembunan uap air di udara dingin menjadi titik-titik air yang membentuk awan",
+    "presipitasi": "jatuhnya titik-titik air dari awan ke permukaan bumi sebagai hujan",
+    "infiltrasi": "penyerapan air hujan ke dalam pori-pori tanah membentuk cadangan air tanah",
+}
+
+
+def p_tahap_hujan(r):
+    nama = r.choice(list(TAHAP_HUJAN))
+    if r.random() < 0.5:
+        return teks_pilihan(
+            r, f"Dalam siklus air, proses {TAHAP_HUJAN[nama]} disebut …", nama,
+            r.sample([n for n in TAHAP_HUJAN if n != nama], 3),
+            f"{nama.capitalize()} adalah {TAHAP_HUJAN[nama]}.")
+    return teks_pilihan(
+        r, f"Yang terjadi pada tahap {nama} dalam siklus air adalah …", TAHAP_HUJAN[nama],
+        r.sample([d for n, d in TAHAP_HUJAN.items() if n != nama], 3),
+        f"Tahap {nama} yaitu {TAHAP_HUJAN[nama]}.")
+
+
+_CONTOH_HUJAN = {
+    "evaporasi": [
+        "air laut menguap naik ke langit saat terkena terik matahari siang hari",
+        "air sungai dan danau berubah menjadi uap air karena pemanasan matahari",
+        "permukaan air waduk menguap menjadi gas di atmosfer",
+    ],
+    "transpirasi": [
+        "pepohonan di hutan melepaskan uap air ke udara melalui daunnya",
+        "tanaman di kebun mengeluarkan uap air saat terkena sinar matahari",
+        "penguapan air dari bagian tumbuhan hijau menuju atmosfer",
+    ],
+    "kondensasi": [
+        "uap air yang naik ke langit dingin berubah menjadi titik-titik air membentuk awan",
+        "kumpulan uap air di lapisan udara dingin mengembun membentuk gumpalan awan mendung",
+        "uap air mendingin di atmosfer sehingga berubah wujud menjadi titik-titik air",
+    ],
+    "presipitasi": [
+        "titik-titik air di awan makin berat lalu jatuh ke bumi sebagai rintik hujan",
+        "awan mendung yang jenuh menurunkan air hujan ke daratan dan lautan",
+        "air jatuh dari langit ke permukaan bumi dalam bentuk hujan",
+    ],
+    "infiltrasi": [
+        "air hujan yang jatuh di tanah berumput meresap masuk ke dalam tanah",
+        "akar pohon membantu air hujan meresap ke lapisan tanah menjadi air tanah",
+        "air hujan masuk melalui pori-pori tanah dan tersimpan di dalam tanah",
+    ],
+}
+
+p_contoh_hujan = _golongkan(
+    _CONTOH_HUJAN, 'Peristiwa "{contoh}" merupakan tahap siklus air yang disebut …',
+    lambda nama, contoh: f"Peristiwa tersebut adalah tahap {nama} ({TAHAP_HUJAN[nama]}).")
+
+
+_HUJAN_DASAR = (
+    '<rect x="0" y="0" width="220" height="150" fill="#eef6ff" stroke="none"/>'
+    # matahari
+    '<circle cx="30" cy="28" r="14" fill="#ffd43b" stroke="#f08c00" stroke-width="1.5"/>'
+    # laut (kiri bawah)
+    '<rect x="0" y="114" width="112" height="36" fill="#74c0fc" stroke="none"/>'
+    '<path d="M0 114 Q28 109 56 114 T112 114" stroke="#1c7ed6" stroke-width="2" fill="none"/>'
+    + _teks(46, 136, "LAUT", 7, warna="#1864ab")
+    # daratan & bukit (kanan bawah)
+    + '<path d="M106 150 L106 114 Q148 92 220 104 L220 150 Z" fill="#b2f2bb" stroke="#2f9e44" stroke-width="1.5"/>'
+    + _teks(176, 138, "TANAH", 7, warna="#2b8a3e")
+    # awan (kanan atas)
+    + '<path d="M108 44 C100 44 96 36 104 31 C106 22 120 20 128 26 C136 18 154 22 156 32 '
+      'C166 34 166 46 154 46 Z" fill="#ffffff" stroke="#748ffc" stroke-width="2"/>'
+    # panah penguapan (naik dari laut)
+    + '<path d="M46 106 L46 68 M62 106 L62 68" stroke="#f08c00" stroke-width="2" stroke-dasharray="4 3"/>'
+    + '<polygon points="46,62 42,70 50,70" fill="#f08c00" stroke="none"/>'
+    + '<polygon points="62,62 58,70 66,70" fill="#f08c00" stroke="none"/>'
+    # titik hujan (dari awan ke daratan)
+    + '<line x1="122" y1="54" x2="118" y2="66" stroke="#1971c2" stroke-width="2"/>'
+    + '<line x1="136" y1="54" x2="132" y2="66" stroke="#1971c2" stroke-width="2"/>'
+    + '<line x1="150" y1="54" x2="146" y2="66" stroke="#1971c2" stroke-width="2"/>'
+    + '<line x1="128" y1="74" x2="124" y2="86" stroke="#1971c2" stroke-width="2"/>'
+    + '<line x1="142" y1="74" x2="138" y2="86" stroke="#1971c2" stroke-width="2"/>'
+    # panah infiltrasi (masuk ke tanah)
+    + '<line x1="168" y1="106" x2="168" y2="122" stroke="#2b8a3e" stroke-width="2"/>'
+    + '<polygon points="168,126 164,119 172,119" fill="#2b8a3e" stroke="none"/>'
+)
+
+_SOROT_HUJAN = {
+    "evaporasi": (54, 86),
+    "kondensasi": (132, 34),
+    "presipitasi": (134, 70),
+    "infiltrasi": (184, 116),
+}
+
+
+def p_gambar_hujan(r):
+    tahap = r.choice(list(_SOROT_HUJAN))
+    cx, cy = _SOROT_HUJAN[tahap]
+    soal = teks_pilihan(
+        r, "Perhatikan gambar siklus air berikut. Tahap terjadinya hujan yang ditunjuk tanda tanya merah adalah …",
+        tahap, [t for t in _SOROT_HUJAN if t != tahap],
+        f"Tanda tanya menunjuk tahap {tahap}, yaitu {TAHAP_HUJAN[tahap]}.")
+    soal["gambar"] = _svg(_HUJAN_DASAR + _tanda(cx, cy))
+    return _k(soal, "hujan-gambar", tahap)
+
+
+_HUJAN = [
+    ("Perputaran air secara terus-menerus dari bumi ke atmosfer lalu kembali lagi ke bumi disebut …",
+     "siklus air (daur air)", ["rotasi bumi", "gaya gesek", "sistem barter"],
+     "Siklus air menjaga ketersediaan air di bumi melalui penguapan, pengembunan, dan hujan."),
+    ("Urutan proses terjadinya hujan dalam siklus air yang benar adalah …",
+     "evaporasi → kondensasi → presipitasi → infiltrasi",
+     ["presipitasi → evaporasi → kondensasi → infiltrasi",
+      "kondensasi → presipitasi → evaporasi → infiltrasi",
+      "infiltrasi → kondensasi → evaporasi → presipitasi"],
+     "Air menguap (evaporasi), mengembun jadi awan (kondensasi), turun jadi hujan (presipitasi), lalu meresap (infiltrasi)."),
+    ("Sumber energi panas utama yang menyebabkan air laut, sungai, dan danau menguap adalah …",
+     "sinar matahari", ["cahaya bulan", "lampu jalan", "gaya magnet"],
+     "Panas matahari memanaskan permukaan air sehingga terjadi evaporasi."),
+    ("Perubahan wujud zat yang terjadi pada tahap evaporasi (penguapan air laut) adalah …",
+     "cair menjadi gas (menguap)",
+     ["gas menjadi cair (mengembun)", "cair menjadi padat (membeku)", "padat menjadi gas (menyublim)"],
+     "Pada evaporasi, air berwujud cair berubah menjadi uap air berwujud gas."),
+    ("Perubahan wujud zat yang terjadi pada tahap kondensasi (pembentukan awan) adalah …",
+     "gas menjadi cair (mengembun)",
+     ["cair menjadi gas (menguap)", "padat menjadi cair (mencair)", "cair menjadi padat (membeku)"],
+     "Uap air (gas) mendingin di langit lalu mengembun menjadi titik-titik air pembentuk awan."),
+    ("Mengapa uap air yang naik tinggi ke atmosfer dapat berubah menjadi awan?",
+     "karena suhu udara di lapisan atas semakin dingin sehingga uap air mengembun",
+     ["karena suhu di atas semakin panas", "karena terkena cahaya bulan", "karena ditarik magnet bumi"],
+     "Suhu dingin di atmosfer membuat uap air melepaskan kalor dan mengembun menjadi titik air."),
+    ("Mengapa titik-titik air di dalam awan akhirnya jatuh ke bumi sebagai hujan?",
+     "karena titik air bergabung menjadi semakin berat sehingga tidak mampu lagi ditahan udara",
+     ["karena awan terkena panas kompor", "karena awan ditiup ke luar angkasa", "karena air laut sudah habis"],
+     "Butiran air yang makin berat ditarik gaya gravitasi bumi sehingga turun sebagai hujan."),
+    ("Peran angin dalam proses terjadinya hujan di wilayah daratan adalah …",
+     "menggerakkan awan dari lautan menuju daratan",
+     ["membekukan air laut", "menyerap air ke dalam tanah", "menghentikan penguapan"],
+     "Angin meniup awan yang terbentuk di atas laut hingga bergerak dan turun hujan di daratan."),
+    ("Perbedaan antara evaporasi dan transpirasi adalah …",
+     "evaporasi penguapan dari perairan, sedangkan transpirasi penguapan dari tumbuhan",
+     ["evaporasi terjadi malam hari, transpirasi siang hari",
+      "evaporasi membentuk es, transpirasi membentuk salju",
+      "evaporasi terjadi di tanah, transpirasi di awan"],
+     "Evaporasi berasal dari laut/sungai/danau, sedangkan transpirasi berasal dari daun tumbuhan."),
+    ("Air hujan yang tidak meresap ke tanah akan mengalir di permukaan (aliran permukaan) menuju …",
+     "selokan, sungai, dan akhirnya kembali ke laut",
+     ["matahari", "awan secara langsung tanpa menguap", "luar angkasa"],
+     "Air permukaan mengalir dari tempat tinggi ke sungai lalu kembali ke laut untuk mengulang siklus."),
+    ("Mengapa keberadaan pohon dan hutan sangat penting bagi tahap infiltrasi siklus air?",
+     "akar pohon menahan air hujan agar lebih banyak meresap ke dalam tanah",
+     ["daun pohon mencegah air menyentuh bumi", "pohon menghentikan penguapan", "pohon membuat tanah menjadi beton"],
+     "Akar tumbuhan menggemburkan tanah sehingga air hujan mudah meresap menjadi cadangan air tanah."),
+    ("Dampak jika seluruh permukaan tanah di kota ditutup aspal atau beton tanpa daerah resapan adalah …",
+     "infiltrasi berkurang sehingga rawan banjir saat hujan dan kekeringan saat kemarau",
+     ["cadangan air tanah menjadi melimpah", "hujan berhenti turun selamanya", "evaporasi menjadi tidak mungkin terjadi"],
+     "Permukaan kedap air menghambat penyerapan air hujan ke dalam tanah."),
+    ("Cara yang dapat dilakukan di lingkungan rumah untuk membantu proses infiltrasi air hujan adalah …",
+     "membuat lubang biopori atau sumur resapan dan menanam tanaman",
+     ["menyemen seluruh halaman rumah", "membuang sampah ke selokan", "menebang semua pohon di pekarangan"],
+     "Biopori, sumur resapan, dan tanaman memperbesar daya serap tanah terhadap air hujan."),
+    ("Air yang jatuh sebagai hujan tetapi membeku menjadi butiran es karena suhu awan sangat dingin disebut …",
+     "hujan es", ["embun pagi", "kabut asap", "angin darat"],
+     "Ketika titik air di awan melewati lapisan udara bersuhu di bawah 0°C, terbentuk butiran es."),
+    ("Mengapa jumlah air di permukaan bumi cenderung tetap meskipun terus digunakan manusia?",
+     "karena air terus berputar dalam siklus air",
+     ["karena air diciptakan baru setiap menit dari batu", "karena manusia tidak memakai air", "karena air tidak pernah menguap"],
+     "Siklus air mengembalikan uap air ke bumi dalam bentuk hujan secara berulang."),
+    ("Salah satu manfaat air hujan bagi kehidupan manusia dan alam adalah …",
+     "menyuburkan tanaman, mengisi sungai, dan menambah cadangan air tanah",
+     ["membuat tanah menjadi kering kerontang", "menghilangkan semua tumbuhan", "menghentikan aliran sungai"],
+     "Hujan menyuplai kebutuhan air tawar bagi pertanian, tumbuhan, hewan, dan manusia."),
+    ("Kegiatan manusia yang dapat mengganggu siklus air dan mengurangi cadangan air tanah adalah …",
+     "penebangan hutan secara liar (gundul)",
+     ["reboisasi atau menanam kembali pohon", "membuat taman kota", "membuat sumur resapan"],
+     "Hutan gundul mengurangi penyerapan air hujan sehingga air langsung mengalir ke sungai dan memicu banjir."),
+    ("Ketika cuaca sangat panas dan matahari bersinar terik di laut, laju evaporasi akan …",
+     "meningkat (semakin cepat)", ["berhenti total", "berubah menjadi pembekuan", "menjadi nol"],
+     "Suhu yang tinggi mempercepat penguapan air permukaan."),
+    ("Gumpalan titik-titik air sangat kecil yang melayang di udara hasil kondensasi uap air disebut …",
+     "awan", ["batu", "pasir", "pelangi"],
+     "Awan terbentuk dari jutaan titik air atau kristal es hasil kondensasi uap air."),
+    ("Gaya yang menyebabkan air hujan jatuh ke bawah menuju permukaan bumi adalah gaya …",
+     "gravitasi", ["magnet", "pegas", "listrik"],
+     "Gaya gravitasi bumi menarik titik-titik air dari awan agar jatuh ke permukaan bumi."),
+]
+
+
 # ======================================================== Bab 4 · gaya dan pengaruhnya
 
 PENGARUH = {
@@ -1073,6 +2311,14 @@ _GESEK = [
 # ------------------------------------------------------------------- perakit
 
 PEMBANGKIT = {
+    "ipas-barter-uang": [p_fungsi_uang, p_fungsi_uang, p_syarat_uang, p_syarat_uang, p_hitung_uang,
+                         _dari_butir(_BARTER_UANG), _dari_butir(_BARTER_UANG), _dari_butir(_BARTER_UANG)],
+    "ipas-kebutuhan": [p_pilih_kebutuhan, p_pilih_kebutuhan, p_prioritas, p_butuh_ingin,
+                       _dari_butir(_KEBUTUHAN), _dari_butir(_KEBUTUHAN)],
+    "ipas-jual-beli": [p_unsur_jb, p_tempat_jb, p_tempat_jb, p_ciri_tempat, p_ciri_tempat,
+                       _dari_butir(_JUAL_BELI), _dari_butir(_JUAL_BELI)],
+    "ipas-belanja-cerdas": [p_sikap_belanja, p_sikap_belanja, p_hitung_belanja, p_hitung_belanja,
+                            _dari_butir(_BELANJA_CERDAS), _dari_butir(_BELANJA_CERDAS)],
     "ipas-peta": [p_bagian, p_bagian, p_gambar_bagian, p_kompas, p_arah_teks, p_arah_kota, p_skala_arti,
                   p_skala_hitung, p_simbol, _dari_butir(_PETA), _dari_butir(_PETA), _dari_butir(_PETA)],
     "ipas-jenis-peta": [_dari_butir(_JENIS), _dari_butir(_JENIS), p_golong_peta, p_contoh_peta, p_bentang],
@@ -1080,6 +2326,14 @@ PEMBANGKIT = {
                    p_batas, p_pernyataan],
     "ipas-pemda": [_dari_butir(_PEMDA), _dari_butir(_PEMDA), _dari_butir(_PEMDA), p_pemimpin, p_pemimpin,
                    p_urutan, p_layanan, p_tugas],
+    "ipas-materi-wujud": [p_golong_wujud, p_golong_wujud, p_contoh_wujud, p_sifat_wujud, p_sifat_wujud,
+                          _dari_butir(_MATERI_WUJUD), _dari_butir(_MATERI_WUJUD)],
+    "ipas-partikel": [p_gambar_partikel, p_gambar_partikel, p_pilih_partikel, p_pilih_partikel,
+                      p_partikel_benda, p_partikel_benda, _dari_butir(_PARTIKEL), _dari_butir(_PARTIKEL)],
+    "ipas-perubahan-wujud": [p_golong_ubah, p_golong_ubah, p_contoh_ubah, p_ubah_arah, p_kalor_ubah,
+                             p_gambar_ubah_wujud, _dari_butir(_UBAH_WUJUD), _dari_butir(_UBAH_WUJUD)],
+    "ipas-hujan": [p_tahap_hujan, p_tahap_hujan, p_contoh_hujan, p_contoh_hujan, p_gambar_hujan,
+                   _dari_butir(_HUJAN), _dari_butir(_HUJAN), _dari_butir(_HUJAN)],
     "ipas-gaya": [_dari_butir(_GAYA), _dari_butir(_GAYA), p_pengaruh, p_pengaruh, p_tarik_dorong],
     "ipas-macam-gaya": [p_jenis_gaya, p_jenis_gaya, p_contoh_gaya, _dari_butir(_MACAM), _dari_butir(_MACAM),
                         p_magnetis],
@@ -1089,10 +2343,13 @@ PEMBANGKIT = {
 }
 
 GABUNGAN = {
+    "ipas-bab-1": ["ipas-barter-uang", "ipas-kebutuhan", "ipas-jual-beli", "ipas-belanja-cerdas"],
     "ipas-bab-2": ["ipas-peta", "ipas-jenis-peta", "ipas-letak", "ipas-pemda"],
+    "ipas-bab-3": ["ipas-materi-wujud", "ipas-partikel", "ipas-perubahan-wujud", "ipas-hujan"],
     "ipas-bab-4": ["ipas-gaya", "ipas-macam-gaya", "ipas-manfaat-gaya", "ipas-gaya-gesek"],
     "ipas-sumatif-2": ["ipas-peta", "ipas-jenis-peta", "ipas-letak", "ipas-pemda",
                        "ipas-gaya", "ipas-macam-gaya", "ipas-manfaat-gaya", "ipas-gaya-gesek"],
+    "ipas-semua": list(PEMBANGKIT),
 }
 
 KODE_TOPIK = [t["kode"] for t in TOPIK]

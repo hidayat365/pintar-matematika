@@ -274,10 +274,21 @@ class UjiSoalInggris(unittest.TestCase):
 class UjiSoalIpas(unittest.TestCase):
     def test_topik_sesuai_kisi_kisi(self):
         self.assertEqual(soal_ipas.KODE_TOPIK, [
-            "ipas-peta", "ipas-jenis-peta", "ipas-letak", "ipas-pemda", "ipas-gaya", "ipas-macam-gaya",
-            "ipas-manfaat-gaya", "ipas-gaya-gesek", "ipas-bab-2", "ipas-bab-4", "ipas-sumatif-2"])
+            "ipas-barter-uang", "ipas-kebutuhan", "ipas-jual-beli", "ipas-belanja-cerdas",
+            "ipas-peta", "ipas-jenis-peta", "ipas-letak", "ipas-pemda",
+            "ipas-materi-wujud", "ipas-partikel", "ipas-perubahan-wujud", "ipas-hujan",
+            "ipas-gaya", "ipas-macam-gaya", "ipas-manfaat-gaya", "ipas-gaya-gesek",
+            "ipas-bab-1", "ipas-bab-2", "ipas-bab-3", "ipas-bab-4",
+            "ipas-sumatif-2", "ipas-semua",
+        ])
         self.assertEqual(bank.nama_mapel("ipas-letak"), "IPAS")
-        self.assertEqual(set(soal_ipas.GABUNGAN["ipas-sumatif-2"]), set(soal_ipas.PEMBANGKIT))
+        self.assertEqual(bank.nama_mapel("ipas-barter-uang"), "IPAS")
+        self.assertEqual(bank.nama_mapel("ipas-hujan"), "IPAS")
+        self.assertEqual(set(soal_ipas.GABUNGAN["ipas-semua"]), set(soal_ipas.PEMBANGKIT))
+        self.assertEqual(
+            set(soal_ipas.GABUNGAN["ipas-sumatif-2"]),
+            set(soal_ipas.GABUNGAN["ipas-bab-2"]) | set(soal_ipas.GABUNGAN["ipas-bab-4"]),
+        )
 
     def test_setiap_topik_menghasilkan_20_soal_unik_dan_sah(self):
         from xml.dom.minidom import parseString
@@ -304,12 +315,25 @@ class UjiSoalIpas(unittest.TestCase):
                     self.assertEqual(len(set(map(str, s["pilihan"]))), 4, s)
 
     def test_butir_tetap_tidak_memuat_jawaban_di_pengecoh(self):
-        for daftar in (soal_ipas._PETA, soal_ipas._JENIS, soal_ipas._LETAK, soal_ipas._PEMDA, soal_ipas._GAYA,
-                       soal_ipas._MACAM, soal_ipas._MANFAAT, soal_ipas._GESEK):
+        for daftar in (
+            soal_ipas._BARTER_UANG, soal_ipas._KEBUTUHAN, soal_ipas._JUAL_BELI, soal_ipas._BELANJA_CERDAS,
+            soal_ipas._PETA, soal_ipas._JENIS, soal_ipas._LETAK, soal_ipas._PEMDA,
+            soal_ipas._MATERI_WUJUD, soal_ipas._PARTIKEL, soal_ipas._UBAH_WUJUD, soal_ipas._HUJAN,
+            soal_ipas._GAYA, soal_ipas._MACAM, soal_ipas._MANFAAT, soal_ipas._GESEK,
+        ):
             for teks, jawab, salah, bahas in daftar:
                 self.assertGreaterEqual(len(set(salah)), 3, teks)
                 self.assertNotIn(jawab, salah, teks)
                 self.assertTrue(bahas, teks)
+
+    def test_svg_bab_3_sah(self):
+        from xml.dom.minidom import parseString
+        r = random.Random(9)
+        for buat in (soal_ipas.p_gambar_partikel, soal_ipas.p_gambar_ubah_wujud, soal_ipas.p_gambar_hujan):
+            for _ in range(30):
+                s = buat(r)
+                parseString(s["gambar"])
+                self.assertEqual(len(set(s["pilihan"])), 4, s)
 
     def test_arah_kota_sesuai_posisi(self):
         r = random.Random(11)
@@ -454,7 +478,7 @@ class UjiApi(unittest.TestCase):
         status, topik = self.minta("/api/topik")
         self.assertEqual(status, 200)
         self.assertEqual([m["kode"] for m in topik["mapel"]], ["matematika", "inggris", "ipas", "sunda"])
-        self.assertEqual([len(m["topik"]) for m in topik["mapel"]], [12, 15, 11, 10])
+        self.assertEqual([len(m["topik"]) for m in topik["mapel"]], [12, 15, 22, 10])
 
         status, latihan = self.minta("/api/latihan", {"nama": "Budi", "topik": "pecahan"})
         self.assertEqual(status, 200)
