@@ -16,6 +16,7 @@ from soal import (  # noqa: E402
     inggris as soal_inggris,
     ipas as soal_ipas,
     matematika as soal,
+    pancasila as soal_pancasila,
     sunda as soal_sunda,
     umum as soal_umum,
 )
@@ -428,6 +429,53 @@ class UjiSoalSunda(unittest.TestCase):
                 self.assertTrue(all(k == kata[0] for k in kata), s)
 
 
+class UjiSoalPancasila(unittest.TestCase):
+    def test_topik_sesuai_daftar_isi(self):
+        self.assertEqual(soal_pancasila.KODE_TOPIK, [
+            "pp-identitas", "pp-menghargai", "pp-desa-kelurahan", "pp-menjelajah",
+            "pp-aturan", "pp-buat-aturan", "pp-hak-kewajiban",
+            "pp-keberagaman", "pp-gotong-royong", "pp-kompak-bersatu", "pp-bahasa-persatuan",
+            "pp-bab-1", "pp-bab-2", "pp-bab-3", "pp-semua",
+        ])
+        self.assertEqual(bank.nama_mapel("pp-identitas"), "Pendidikan Pancasila")
+        self.assertEqual(bank.nama_mapel("pp-bahasa-persatuan"), "Pendidikan Pancasila")
+        self.assertEqual(set(soal_pancasila.GABUNGAN["pp-semua"]), set(soal_pancasila.PEMBANGKIT))
+        self.assertEqual(len(bank.KODE_TOPIK), len(set(bank.KODE_TOPIK)))
+
+    def test_setiap_topik_menghasilkan_20_soal_unik_dan_sah(self):
+        for kode in soal_pancasila.KODE_TOPIK:
+            for benih in range(150):
+                daftar = soal_pancasila.buat_latihan(kode, rng=random.Random(benih))
+                self.assertEqual(len(daftar), 20, kode)
+                kunci = {(s["teks"], s.get("bacaan"), s.get("gambar"), tuple(sorted(s["pilihan"]))) for s in daftar}
+                self.assertEqual(len(kunci), 20, kode)
+                for s in daftar:
+                    self.assertEqual(len(set(s["pilihan"])), 4, s)
+                    self.assertIn(s["benar"], range(4), s)
+                    self.assertTrue(s["pembahasan"], s)
+                    self.assertNotIn("kunci", s)
+
+    def test_setiap_pembangkit_berjalan(self):
+        r = random.Random(7)
+        for daftar in soal_pancasila.PEMBANGKIT.values():
+            for buat in daftar:
+                for _ in range(300):
+                    s = buat(r)
+                    self.assertEqual(len(set(map(str, s["pilihan"]))), 4, s)
+
+    def test_butir_tetap_tidak_memuat_jawaban_di_pengecoh(self):
+        for daftar in (
+            soal_pancasila._IDENTITAS, soal_pancasila._MENGHARGAI, soal_pancasila._DESA_KEL,
+            soal_pancasila._MENJELAJAH, soal_pancasila._ATURAN, soal_pancasila._BUAT_ATURAN,
+            soal_pancasila._HAK_WAJIB, soal_pancasila._KEBERAGAMAN, soal_pancasila._GOTONG_ROYONG,
+            soal_pancasila._SITUASI_KOMPAK, soal_pancasila._KOMPAK, soal_pancasila._BAHASA_PERSATUAN,
+        ):
+            for teks, jawab, salah, bahas in daftar:
+                self.assertGreaterEqual(len(set(salah)), 3, teks)
+                self.assertNotIn(jawab, salah, teks)
+                self.assertTrue(bahas, teks)
+
+
 class UjiApi(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
@@ -477,8 +525,9 @@ class UjiApi(unittest.TestCase):
     def test_alur_lengkap(self):
         status, topik = self.minta("/api/topik")
         self.assertEqual(status, 200)
-        self.assertEqual([m["kode"] for m in topik["mapel"]], ["matematika", "inggris", "ipas", "sunda"])
-        self.assertEqual([len(m["topik"]) for m in topik["mapel"]], [12, 15, 22, 10])
+        self.assertEqual([m["kode"] for m in topik["mapel"]],
+                         ["matematika", "inggris", "ipas", "pancasila", "sunda"])
+        self.assertEqual([len(m["topik"]) for m in topik["mapel"]], [12, 15, 22, 15, 10])
 
         status, latihan = self.minta("/api/latihan", {"nama": "Budi", "topik": "pecahan"})
         self.assertEqual(status, 200)
@@ -518,6 +567,19 @@ class UjiApi(unittest.TestCase):
         _, catatan = self.minta("/api/riwayat")
         baris = next(x for x in catatan["latihan"] if x["id"] == latihan["id"])
         self.assertEqual((baris["mapel"], baris["nama_topik"]), ("Bahasa Inggris", "Unit 10 · He Always Gets Up at 5 O'clock"))
+
+    def test_latihan_pendidikan_pancasila(self):
+        status, latihan = self.minta("/api/latihan", {"nama": "Siti", "topik": "pp-gotong-royong"})
+        self.assertEqual(status, 200)
+        self.assertEqual(latihan["mapel"], "Pendidikan Pancasila")
+        self.assertEqual(len(latihan["soal"]), 20)
+        self.assertNotIn("benar", latihan["soal"][0])
+        kunci = self.kunci(latihan["id"])
+        status, hasil = self.minta(f"/api/latihan/{latihan['id']}/jawab", {"jawaban": kunci})
+        self.assertEqual((status, hasil["nilai"]), (200, 100))
+        _, catatan = self.minta("/api/riwayat")
+        baris = next(x for x in catatan["latihan"] if x["id"] == latihan["id"])
+        self.assertEqual((baris["mapel"], baris["nama_topik"]), ("Pendidikan Pancasila", "Gotong Royong"))
 
     def test_batalkan_latihan(self):
         _, latihan = self.minta("/api/latihan", {"nama": "Budi", "topik": "perkalian"})

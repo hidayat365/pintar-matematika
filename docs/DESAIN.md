@@ -127,6 +127,26 @@ sumbernya tidak tersedia. Satu topik untuk setiap butir kisi-kisi, dikelompokkan
 | `ipas-sumatif-2` | | Latihan Sumatif 2 | campuran Bab 2 dan Bab 4 |
 | `ipas-semua` | | Campuran Semua Bab | campuran seluruh Bab 1–4 |
 
+### Mata pelajaran Pendidikan Pancasila (kelas 4)
+
+Mengikuti buku siswa Kemendikbudristek **Pendidikan Pancasila untuk SD/MI Kelas IV** (2023, Kurikulum Merdeka):
+
+| Kode | Bab | Topik | Isi soal |
+|---|---|---|---|
+| `pp-identitas` | Bab 1 | Identitas Masyarakat | identitas diri & masyarakat, 6 agama resmi, suku bangsa, bahasa daerah, adat |
+| `pp-menghargai` | Bab 1 | Menghargai Perbedaan Identitas | toleransi, Bhinneka Tunggal Ika, pengamalan sila Pancasila |
+| `pp-desa-kelurahan` | Bab 1 | Perangkat Desa dan Kelurahan | perbedaan desa & kelurahan, kepala desa, lurah, BPD, RT/RW, lembaga desa |
+| `pp-menjelajah` | Bab 1 | Menjelajah Lingkungan Sekitar | kenampakan alam & buatan, fasilitas umum, sikap menjaga lingkungan |
+| `pp-aturan` | Bab 2 | Aturan di Lingkungan Sekitar | aturan tertulis/tidak tertulis, 4 norma, aturan di rumah, sekolah, masyarakat, jalan raya |
+| `pp-buat-aturan` | Bab 2 | Membuat & Melaksanakan Aturan | musyawarah mufakat, kesepakatan kelas, sikap disiplin |
+| `pp-hak-kewajiban` | Bab 2 | Hak dan Kewajiban | hak & kewajiban di rumah, sekolah, masyarakat secara seimbang |
+| `pp-keberagaman` | Bab 3 | Keberagaman Sosial dan Budaya | rumah adat, tarian, alat musik, makanan khas, profesi, pelestarian budaya |
+| `pp-gotong-royong` | Bab 3 | Gotong Royong | makna, nilai, contoh di rumah/sekolah/masyarakat, tradisi gotong royong daerah |
+| `pp-kompak-bersatu` | Bab 3 | Kompak dan Bersatu | persatuan dalam keberagaman, kerja sama tim, sportivitas, kerukunan |
+| `pp-bahasa-persatuan` | Bab 3 | Bahasa Indonesia Pemersatu | Sumpah Pemuda, Pasal 36 UUD 1945, fungsi bahasa, Trigatra Bangun Bahasa |
+| `pp-bab-1` .. `pp-bab-3` | | Gabungan per bab | campuran subtopik bab itu |
+| `pp-semua` | | Campuran Semua Bab | campuran seluruh Bab 1–3 |
+
 Sebagian soal bergambar (SVG buatan server): peta berlabel dengan tanda tanya pada bagian yang
 ditanyakan, mata angin, letak dua kota, kisi garis lintang dan bujur, dan simbol peta. Daerah pada
 bacaan batas wilayah adalah daerah contoh (nama rekaan) agar tidak memuat data wilayah yang keliru.
@@ -278,7 +298,7 @@ Baris bisa diklik untuk membuka kembali halaman Hasil lengkap dengan pembahasan.
         │  HTTP + JSON
         ▼
  app.py  ── server HTTP + API + penilaian
-   ├── bank.py   ── daftar mata pelajaran → paket soal/ (matematika, inggris, ipas, sunda)
+   ├── bank.py   ── daftar mata pelajaran → paket soal/ (matematika, inggris, ipas, pancasila, sunda)
    └── SQLite    ── data/latihan.db
 ```
 
@@ -293,6 +313,7 @@ soal/
   matematika.py     pembangkit soal Matematika (kelas 4)
   inggris.py        pembangkit soal Bahasa Inggris (kelas 4)
   ipas.py           pembangkit soal IPAS (kelas 4)
+  pancasila.py      pembangkit soal Pendidikan Pancasila (kelas 4)
   sunda.py          pembangkit soal Bahasa Sunda (kelas 1)
 static/index.html   kerangka halaman
 static/style.css    tampilan

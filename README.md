@@ -2,12 +2,12 @@
 
 Repositori ini berisi dua program belajar matematika:
 
-1. **Bintang Kelas** — aplikasi web latihan soal SD: Matematika, Bahasa Inggris, IPAS, dan Bahasa Sunda (di bawah ini).
+1. **Bintang Kelas** — aplikasi web latihan soal SD: Matematika, Bahasa Inggris, IPAS, Pendidikan Pancasila, dan Bahasa Sunda (di bawah ini).
 2. **Math Guru AI** — asisten tanya-jawab matematika di terminal ([lihat di bawah](#-math-guru-ai)).
 
 ## Aplikasi Latihan Soal SD
 
-- Empat mata pelajaran dalam satu aplikasi: **Matematika**, **Bahasa Inggris**, dan **IPAS** (kelas 4),
+- Lima mata pelajaran dalam satu aplikasi: **Matematika**, **Bahasa Inggris**, **IPAS**, dan **Pendidikan Pancasila** (kelas 4),
   serta **Bahasa Sunda** (kelas 1)
 - 20 soal pilihan ganda yang selalu baru setiap kali latihan
 - Matematika — 12 pilihan topik: penjumlahan & pengurangan, perkalian, pembagian, pecahan, KPK & FPB,
@@ -23,6 +23,11 @@ Repositori ini berisi dua program belajar matematika:
   Bab 3 (materi & wujud zat, sifat partikel, perubahan wujud zat, proses terjadinya hujan), dan Bab 4
   (gaya, macam-macam gaya, manfaat gaya, gaya gesek), ditambah gabungan per bab, Latihan Sumatif 2, dan
   Campuran Semua Bab
+- Pendidikan Pancasila kelas 4 — mengikuti buku Kemendikbudristek *Pendidikan Pancasila untuk SD/MI Kelas IV* (2023):
+  Bab 1 (identitas masyarakat, menghargai perbedaan, perangkat desa & kelurahan, menjelajah lingkungan),
+  Bab 2 (aturan di lingkungan sekitar, membuat & melaksanakan aturan, hak dan kewajiban), dan
+  Bab 3 (keberagaman sosial & budaya, gotong royong, kompak & bersatu, bahasa Indonesia sebagai bahasa persatuan),
+  ditambah gabungan per bab dan Campuran Semua Bab
 - Bahasa Sunda kelas 1 — mengikuti buku Dinas Pendidikan Provinsi Jawa Barat *Pamekar Diajar Basa
   Sunda*: satu topik per pangajaran (1–4 semester 1, 5–8 semester 2), ditambah gabungan tiap semester
 - Nilai langsung dihitung, lengkap dengan pembahasan tiap soal
