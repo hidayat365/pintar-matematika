@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Bintang Kelas — server latihan soal SD (Matematika, Bahasa Inggris, IPAS, Bahasa Sunda).
+"""Bintang Kelas — server latihan soal SD (Matematika, Bahasa Inggris, IPAS, Pendidikan Pancasila, Bahasa Sunda).
 
 Jalankan:  python3 app.py   lalu buka http://localhost:8000
 Hanya memakai pustaka standar Python. Hasil latihan disimpan di SQLite.
